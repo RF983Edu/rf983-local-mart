@@ -33,8 +33,8 @@ $("#languageToggle").addEventListener("click",()=>setLanguage(language==="en"?"m
 $("#cartButton").addEventListener("click",()=>{$("#cartDrawer").classList.add("open");$("#cartDrawer").setAttribute("aria-hidden","false")});
 function closeCart(){$("#cartDrawer").classList.remove("open");$("#cartDrawer").setAttribute("aria-hidden","true")}
 $("#closeCart").addEventListener("click",closeCart);$("#drawerBackdrop").addEventListener("click",closeCart);
-$("#locationButton").addEventListener("click",()=>openModal(t("coming"),t("locationMessage"),"📍"));
-document.querySelectorAll(".portal-button").forEach(btn=>btn.addEventListener("click",()=>{const shop=btn.dataset.portal==="shop";openModal(t("coming"),t(shop?"shopMessage":"deliveryMessage"),shop?"🏪":"🚲")}));
+$("#locationButton").addEventListener("click",()=>openModal(t("coming"),t("locationMessage"),"⌖"));
+document.querySelectorAll(".portal-button").forEach(btn=>btn.addEventListener("click",()=>{const shop=btn.dataset.portal==="shop";openModal(t("coming"),t(shop?"shopMessage":"deliveryMessage"),shop?"S":"D")}));
 document.querySelectorAll("[data-close-modal]").forEach(el=>el.addEventListener("click",closeModal));
 $("#menuToggle").addEventListener("click",()=>$(".desktop-nav").classList.toggle("show"));
 document.querySelectorAll(".desktop-nav a").forEach(a=>a.addEventListener("click",()=>$(".desktop-nav").classList.remove("show")));
