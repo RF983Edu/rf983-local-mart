@@ -129,3 +129,18 @@ body{color:var(--ink);background:#fff;font-family:"DM Sans","Manjari",sans-serif
 .order-card{border-radius:14px}
 @media(max-width:900px){.hero{min-height:0}.hero-art.hero-photo{height:350px}.product-art{height:175px}.category-emoji{height:82px}}
 @media(max-width:650px){.site-header{height:70px}.hero{padding:52px 20px 45px}.hero h1{font-size:clamp(39px,11vw,53px)}.hero-art.hero-photo{height:265px;border-radius:22px}.section{padding:62px 20px}.category-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.category-emoji{height:72px}.product-grid{gap:12px}.product-art{height:140px}.product-info{padding:12px}.product-info h3{font-size:13px}.product-price{font-size:15px}.partner-card{padding:15px}.partner-photo{height:145px}.closing-banner{margin:0 16px 45px;padding:27px 22px;border-radius:20px}.how-section{padding:62px 20px}.steps-grid{gap:12px}.steps-grid article{padding:12px}.step-icon-photo{height:110px}.portal-main{padding:25px 15px}.panel-card{padding:16px}.stat-card{padding:14px}}
+
+/* Accurate, recognisable product photography for key Kerala grocery staples */
+.product-art img.product-packshot{
+  object-fit:contain;
+  padding:12px;
+  background:linear-gradient(145deg,#f8faf8,#edf3ee);
+}
+.product-card:has(.product-packshot) .product-art{
+  background:#f3f7f3;
+}
+.product-card:has(.product-packshot) .product-art:after{display:none}
+.product-card:has(.product-packshot) .product-art img{
+  transition:transform .35s ease;
+}
+.product-card:has(.product-packshot):hover .product-art img{transform:scale(1.035)}
