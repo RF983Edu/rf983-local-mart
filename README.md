@@ -57,3 +57,17 @@ The project is being developed by a minor. A parent/guardian and qualified profe
 ---
 
 RF983 Local Mart · **Together We Grow!**
+
+## Photography credits
+
+The preview uses externally hosted photographs from Unsplash. Images are loaded from Unsplash image URLs; an internet connection is required for them to appear.
+
+- Fresh produce: [Artur Ament](https://unsplash.com/photos/fresh-celery-tomatoes-and-leafy-greens-at-a-market-p_CUy44gYc4), [nrd](https://unsplash.com/photos/assorted-variety-vegetables-on-rack-7vvNhFSBW2Y)
+- Fruit market: [MChe Lee](https://unsplash.com/photos/fresh-fruits-and-snacks-displayed-at-a-market-stall-hLrwZgB8IMg)
+- Bakery: [Tanya Barrow](https://unsplash.com/photos/freshly-baked-bread-loaves-displayed-in-a-bakery-o3JsIJF8_2A)
+- Eggs and market produce: [Yasima Matsaeva](https://unsplash.com/photos/fresh-market-produce-and-eggs-UkfixOma5Lc)
+- Dairy shelf: [Michael Brooks Jr.](https://unsplash.com/photos/a-display-of-milk-in-a-grocery-store-jqal6imyDT0)
+- Household cleaning products: [James Lo](https://unsplash.com/photos/assorted-cleaning-supplies-and-tools-on-a-counter-q2nkH-OpBNo)
+- Bicycle: [Philipp Hubert](https://unsplash.com/photos/black-bicycle-with-crate-on-street-Y6r-6SgPD18)
+
+Images are used under the [Unsplash License](https://unsplash.com/license).
