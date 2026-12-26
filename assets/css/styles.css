@@ -22,3 +22,26 @@
 .photo-credit{display:block;width:100%;font-size:9px;color:#8a958d;margin-top:5px}.photo-credit a{color:var(--green);text-decoration:underline}
 @media(max-width:900px){.hero-art.hero-photo{height:340px;transform:none}}
 @media(max-width:650px){.hero-art.hero-photo{height:255px;transform:none;margin:12px 0 0;border-radius:21px}.product-art{height:125px}.partner-photo{height:135px}}
+
+
+/* Grocery marketplace product-card refinement */
+.product-card{border:1px solid #e8eee9;border-radius:18px;background:#fff;box-shadow:0 3px 14px rgba(20,55,34,.035);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.product-card:hover{border-color:#c9dfce;box-shadow:0 14px 32px rgba(20,55,34,.10);transform:translateY(-3px)}
+.product-art{height:190px;background:#f4f7f3}
+.product-art img{object-position:center}
+.product-category-chip{position:absolute;right:11px;top:11px;z-index:1;padding:5px 8px;border-radius:20px;background:rgba(22,43,29,.72);color:#fff;font-size:8px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;backdrop-filter:blur(8px)}
+.product-info{padding:15px 15px 14px}
+.product-shop{font-size:8px;letter-spacing:.13em;color:#829087}
+.product-info h3{font-size:15px;font-weight:750;letter-spacing:-.02em;margin:6px 0 3px;min-height:23px}
+.product-meta{font-size:10px;color:#7b887e}
+.product-bottom{margin-top:15px;padding-top:12px;border-top:1px solid #edf1ed;min-height:47px}
+.price-stack{display:flex;flex-direction:column;gap:1px}
+.price-stack .product-price{font-size:18px;line-height:1.2;color:#173d27}
+.price-stack small{font-size:9px;color:#8a958d}
+.add-button{min-width:76px;border:1px solid #b9d9c2;background:#eff8f1;color:#176c3d;border-radius:10px;padding:9px 12px;font-size:11px;font-weight:800;transition:background .18s,border-color .18s}
+.add-button:hover{background:#dff1e3;border-color:#8fc69d}
+.quantity-control{display:flex;align-items:center;gap:12px;padding:4px;border:1px solid #b9d9c2;background:#f1f8f2;border-radius:11px;color:#174d2e}
+.quantity-control strong{font-size:12px;min-width:12px;text-align:center}
+.quantity-button{width:27px;height:27px;border:0;border-radius:8px;background:#fff;color:#176c3d;font-size:18px;line-height:1;cursor:pointer;box-shadow:0 1px 3px rgba(20,55,34,.08)}
+.quantity-button:hover{background:#dff1e3}
+@media(max-width:650px){.product-art{height:132px}.product-info{padding:11px}.product-info h3{font-size:13px}.product-bottom{margin-top:11px;padding-top:10px}.price-stack .product-price{font-size:16px}.quantity-control{gap:7px}.quantity-button{width:25px;height:25px}}
