@@ -158,3 +158,11 @@ body{color:var(--ink);background:#fff;font-family:"DM Sans","Manjari",sans-serif
 .cart-remove{border:0;background:transparent;color:#9a5148;font-size:10px;font-weight:700;padding:6px 3px;cursor:pointer}
 .cart-quantity-button:focus-visible,.cart-remove:focus-visible{outline:2px solid #147a45;outline-offset:2px}
 @media(max-width:420px){.cart-row{gap:8px}.cart-row-controls{gap:5px}}
+
+/* Multi-shop cart grouping and independent shop subtotals */
+.cart-shop-group{padding:0 0 8px;margin-bottom:13px;border-bottom:1px solid #e7eee8}
+.cart-shop-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;background:#f5faf6;border-radius:9px}
+.cart-shop-heading strong{font-size:12px;color:#176c3d}
+.cart-shop-heading span{font-size:10px;font-weight:700;color:#627267;white-space:nowrap}
+.cart-shop-group .cart-row{padding:12px 2px;border-bottom:1px solid #f0f3f0}
+.cart-shop-group .cart-row:last-child{border-bottom:0}
