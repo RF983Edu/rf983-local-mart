@@ -20,7 +20,7 @@ The current GitHub Pages frontend is a **static demonstration preview**. It incl
 ## Important preview limitations
 
 - Sample shops, products, prices and stock are fictional demonstration data.
-- The cart is local to the browser and does not create an order.
+- The demonstration cart is saved in the same browser on the same device for convenience. It does not sync between devices, create an order or collect payments.
 - No customer, shopkeeper or delivery-partner accounts are created.
 - No personal data, payments, UPI, COD, live delivery requests or location tracking are processed.
 - Portal buttons explain the planned workflows; they are not live registration forms.
