@@ -17112,6 +17112,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2366,
+    "name": "Baby Bath Wash · 50 ml",
+    "baseName": "Baby Bath Wash",
+    "ml": "",
+    "category": "Baby, Pet & Home Essentials",
+    "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 ml",
+    "brand": ""
+  },
+  {
+    "id": 2367,
     "name": "Baby Bath Wash · 100 ml",
     "baseName": "Baby Bath Wash",
     "ml": "",
@@ -17121,7 +17131,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2367,
+    "id": 2368,
     "name": "Baby Bath Wash · 200 ml",
     "baseName": "Baby Bath Wash",
     "ml": "",
@@ -17131,7 +17141,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2368,
+    "id": 2369,
     "name": "Baby Bath Wash · 500 ml",
     "baseName": "Baby Bath Wash",
     "ml": "",
@@ -17141,7 +17151,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2369,
+    "id": 2370,
     "name": "Baby Bath Wash · 1 L",
     "baseName": "Baby Bath Wash",
     "ml": "",
@@ -17151,17 +17161,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2370,
-    "name": "Baby Bath Wash · 2 L",
-    "baseName": "Baby Bath Wash",
+    "id": 2371,
+    "name": "Baby Shampoo · 50 ml",
+    "baseName": "Baby Shampoo",
     "ml": "",
     "category": "Baby, Pet & Home Essentials",
     "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "2 L",
+    "packSize": "50 ml",
     "brand": ""
   },
   {
-    "id": 2371,
+    "id": 2372,
     "name": "Baby Shampoo · 100 ml",
     "baseName": "Baby Shampoo",
     "ml": "",
@@ -17171,7 +17181,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2372,
+    "id": 2373,
     "name": "Baby Shampoo · 200 ml",
     "baseName": "Baby Shampoo",
     "ml": "",
@@ -17181,7 +17191,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2373,
+    "id": 2374,
     "name": "Baby Shampoo · 500 ml",
     "baseName": "Baby Shampoo",
     "ml": "",
@@ -17191,7 +17201,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2374,
+    "id": 2375,
     "name": "Baby Shampoo · 1 L",
     "baseName": "Baby Shampoo",
     "ml": "",
@@ -17201,17 +17211,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2375,
-    "name": "Baby Shampoo · 2 L",
-    "baseName": "Baby Shampoo",
+    "id": 2376,
+    "name": "Baby Lotion · 50 ml",
+    "baseName": "Baby Lotion",
     "ml": "",
     "category": "Baby, Pet & Home Essentials",
     "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "2 L",
+    "packSize": "50 ml",
     "brand": ""
   },
   {
-    "id": 2376,
+    "id": 2377,
     "name": "Baby Lotion · 100 ml",
     "baseName": "Baby Lotion",
     "ml": "",
@@ -17221,7 +17231,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2377,
+    "id": 2378,
     "name": "Baby Lotion · 200 ml",
     "baseName": "Baby Lotion",
     "ml": "",
@@ -17231,7 +17241,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2378,
+    "id": 2379,
     "name": "Baby Lotion · 500 ml",
     "baseName": "Baby Lotion",
     "ml": "",
@@ -17241,7 +17251,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2379,
+    "id": 2380,
     "name": "Baby Lotion · 1 L",
     "baseName": "Baby Lotion",
     "ml": "",
@@ -17251,17 +17261,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2380,
-    "name": "Baby Lotion · 2 L",
-    "baseName": "Baby Lotion",
+    "id": 2381,
+    "name": "Baby Oil · 50 ml",
+    "baseName": "Baby Oil",
     "ml": "",
     "category": "Baby, Pet & Home Essentials",
     "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "2 L",
+    "packSize": "50 ml",
     "brand": ""
   },
   {
-    "id": 2381,
+    "id": 2382,
     "name": "Baby Oil · 100 ml",
     "baseName": "Baby Oil",
     "ml": "",
@@ -17271,7 +17281,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2382,
+    "id": 2383,
     "name": "Baby Oil · 200 ml",
     "baseName": "Baby Oil",
     "ml": "",
@@ -17281,7 +17291,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2383,
+    "id": 2384,
     "name": "Baby Oil · 500 ml",
     "baseName": "Baby Oil",
     "ml": "",
@@ -17291,23 +17301,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2384,
+    "id": 2385,
     "name": "Baby Oil · 1 L",
     "baseName": "Baby Oil",
     "ml": "",
     "category": "Baby, Pet & Home Essentials",
     "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
     "packSize": "1 L",
-    "brand": ""
-  },
-  {
-    "id": 2385,
-    "name": "Baby Oil · 2 L",
-    "baseName": "Baby Oil",
-    "ml": "",
-    "category": "Baby, Pet & Home Essentials",
-    "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "2 L",
     "brand": ""
   },
   {
@@ -17512,6 +17512,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2406,
+    "name": "Baby Laundry Detergent · 50 ml",
+    "baseName": "Baby Laundry Detergent",
+    "ml": "",
+    "category": "Baby, Pet & Home Essentials",
+    "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 ml",
+    "brand": ""
+  },
+  {
+    "id": 2407,
     "name": "Baby Laundry Detergent · 100 ml",
     "baseName": "Baby Laundry Detergent",
     "ml": "",
@@ -17521,7 +17531,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2407,
+    "id": 2408,
     "name": "Baby Laundry Detergent · 200 ml",
     "baseName": "Baby Laundry Detergent",
     "ml": "",
@@ -17531,7 +17541,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2408,
+    "id": 2409,
     "name": "Baby Laundry Detergent · 500 ml",
     "baseName": "Baby Laundry Detergent",
     "ml": "",
@@ -17541,23 +17551,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2409,
+    "id": 2410,
     "name": "Baby Laundry Detergent · 1 L",
     "baseName": "Baby Laundry Detergent",
     "ml": "",
     "category": "Baby, Pet & Home Essentials",
     "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
     "packSize": "1 L",
-    "brand": ""
-  },
-  {
-    "id": 2410,
-    "name": "Baby Laundry Detergent · 2 L",
-    "baseName": "Baby Laundry Detergent",
-    "ml": "",
-    "category": "Baby, Pet & Home Essentials",
-    "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "2 L",
     "brand": ""
   },
   {
@@ -17762,6 +17762,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2431,
+    "name": "Pet Shampoo · 50 ml",
+    "baseName": "Pet Shampoo",
+    "ml": "",
+    "category": "Baby, Pet & Home Essentials",
+    "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 ml",
+    "brand": ""
+  },
+  {
+    "id": 2432,
     "name": "Pet Shampoo · 100 ml",
     "baseName": "Pet Shampoo",
     "ml": "",
@@ -17771,7 +17781,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2432,
+    "id": 2433,
     "name": "Pet Shampoo · 200 ml",
     "baseName": "Pet Shampoo",
     "ml": "",
@@ -17781,7 +17791,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2433,
+    "id": 2434,
     "name": "Pet Shampoo · 500 ml",
     "baseName": "Pet Shampoo",
     "ml": "",
@@ -17791,23 +17801,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2434,
+    "id": 2435,
     "name": "Pet Shampoo · 1 L",
     "baseName": "Pet Shampoo",
     "ml": "",
     "category": "Baby, Pet & Home Essentials",
     "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
     "packSize": "1 L",
-    "brand": ""
-  },
-  {
-    "id": 2435,
-    "name": "Pet Shampoo · 2 L",
-    "baseName": "Pet Shampoo",
-    "ml": "",
-    "category": "Baby, Pet & Home Essentials",
-    "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "2 L",
     "brand": ""
   },
   {
@@ -19812,6 +19812,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2636,
+    "name": "Diya Oil · 50 ml",
+    "baseName": "Diya Oil",
+    "ml": "",
+    "category": "Baby, Pet & Home Essentials",
+    "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 ml",
+    "brand": ""
+  },
+  {
+    "id": 2637,
     "name": "Diya Oil · 100 ml",
     "baseName": "Diya Oil",
     "ml": "",
@@ -19821,7 +19831,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2637,
+    "id": 2638,
     "name": "Diya Oil · 200 ml",
     "baseName": "Diya Oil",
     "ml": "",
@@ -19831,7 +19841,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2638,
+    "id": 2639,
     "name": "Diya Oil · 500 ml",
     "baseName": "Diya Oil",
     "ml": "",
@@ -19841,23 +19851,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2639,
+    "id": 2640,
     "name": "Diya Oil · 1 L",
     "baseName": "Diya Oil",
     "ml": "",
     "category": "Baby, Pet & Home Essentials",
     "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
     "packSize": "1 L",
-    "brand": ""
-  },
-  {
-    "id": 2640,
-    "name": "Diya Oil · 2 L",
-    "baseName": "Diya Oil",
-    "ml": "",
-    "category": "Baby, Pet & Home Essentials",
-    "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "2 L",
     "brand": ""
   },
   {
@@ -24212,6 +24212,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3076,
+    "name": "Johnson's Baby Shampoo · 50 ml",
+    "baseName": "Johnson's Baby Shampoo",
+    "ml": "",
+    "category": "Baby, Pet & Home Essentials",
+    "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 ml",
+    "brand": "Johnson's"
+  },
+  {
+    "id": 3077,
     "name": "Johnson's Baby Shampoo · 100 ml",
     "baseName": "Johnson's Baby Shampoo",
     "ml": "",
@@ -24221,7 +24231,7 @@ window.RF983_CATALOGUE = [
     "brand": "Johnson's"
   },
   {
-    "id": 3077,
+    "id": 3078,
     "name": "Johnson's Baby Shampoo · 200 ml",
     "baseName": "Johnson's Baby Shampoo",
     "ml": "",
@@ -24231,7 +24241,7 @@ window.RF983_CATALOGUE = [
     "brand": "Johnson's"
   },
   {
-    "id": 3078,
+    "id": 3079,
     "name": "Johnson's Baby Shampoo · 500 ml",
     "baseName": "Johnson's Baby Shampoo",
     "ml": "",
@@ -24241,7 +24251,7 @@ window.RF983_CATALOGUE = [
     "brand": "Johnson's"
   },
   {
-    "id": 3079,
+    "id": 3080,
     "name": "Johnson's Baby Shampoo · 1 L",
     "baseName": "Johnson's Baby Shampoo",
     "ml": "",
@@ -24251,17 +24261,17 @@ window.RF983_CATALOGUE = [
     "brand": "Johnson's"
   },
   {
-    "id": 3080,
-    "name": "Johnson's Baby Shampoo · 2 L",
-    "baseName": "Johnson's Baby Shampoo",
+    "id": 3081,
+    "name": "Himalaya Baby Lotion · 50 ml",
+    "baseName": "Himalaya Baby Lotion",
     "ml": "",
     "category": "Baby, Pet & Home Essentials",
     "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "2 L",
-    "brand": "Johnson's"
+    "packSize": "50 ml",
+    "brand": "Himalaya"
   },
   {
-    "id": 3081,
+    "id": 3082,
     "name": "Himalaya Baby Lotion · 100 ml",
     "baseName": "Himalaya Baby Lotion",
     "ml": "",
@@ -24271,7 +24281,7 @@ window.RF983_CATALOGUE = [
     "brand": "Himalaya"
   },
   {
-    "id": 3082,
+    "id": 3083,
     "name": "Himalaya Baby Lotion · 200 ml",
     "baseName": "Himalaya Baby Lotion",
     "ml": "",
@@ -24281,7 +24291,7 @@ window.RF983_CATALOGUE = [
     "brand": "Himalaya"
   },
   {
-    "id": 3083,
+    "id": 3084,
     "name": "Himalaya Baby Lotion · 500 ml",
     "baseName": "Himalaya Baby Lotion",
     "ml": "",
@@ -24291,23 +24301,13 @@ window.RF983_CATALOGUE = [
     "brand": "Himalaya"
   },
   {
-    "id": 3084,
+    "id": 3085,
     "name": "Himalaya Baby Lotion · 1 L",
     "baseName": "Himalaya Baby Lotion",
     "ml": "",
     "category": "Baby, Pet & Home Essentials",
     "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
     "packSize": "1 L",
-    "brand": "Himalaya"
-  },
-  {
-    "id": 3085,
-    "name": "Himalaya Baby Lotion · 2 L",
-    "baseName": "Himalaya Baby Lotion",
-    "ml": "",
-    "category": "Baby, Pet & Home Essentials",
-    "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "2 L",
     "brand": "Himalaya"
   },
   {
