@@ -1,4 +1,4 @@
-/* RF983 Local Mart central catalogue. Official product packshots are used where verified; no shop prices or shop assignments are stored here. */
+/* RF983 Local Mart central catalogue. Produce photos are matched to the product; attribution metadata is stored with each Commons image. */
 window.RF983_CATALOGUE = [
   {
     "id": 3,
@@ -6,9 +6,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Tomatoes",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://cdn.pixabay.com/photo/2022/09/05/09/50/tomatoes-7433786_640.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomato%20je.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Softeis",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg"
+    }
   },
   {
     "id": 8,
@@ -16,9 +21,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Carrots",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://www.ksgardennursery.com/wp-content/uploads/2021/01/Carrot-Early-Nantus-Desi-Vegetable-Seeds.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrots%20at%20Ljubljana%20Central%20Market.JPG?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "domdomegg",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Carrots_at_Ljubljana_Central_Market.JPG"
+    }
   },
   {
     "id": 13,
@@ -26,9 +36,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Potatoes",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://www.foodandwine.com/thmb/-Yxlx-cou8lNguYnp5HcNH2rX1Q=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Potatoes-May-No-Longer-Be-Considered-a-Vegetable-FT-BLOG1223-83fa6005a5bf4210aac4b1cc6fd35774.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Potatoes%202.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Potatoes_2.jpg"
+    }
   },
   {
     "id": 18,
@@ -36,9 +51,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Red Onions",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://cdn.pixabay.com/photo/2016/06/02/01/35/vegetables-1430062_1280.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Three%20whole%20red%20onions.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Anja",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Three_whole_red_onions.jpg"
+    }
   },
   {
     "id": 23,
@@ -66,9 +86,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Green Chillies",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://www.indianveggiedelight.com/wp-content/uploads/2023/07/how-to-store-green-chilies-1.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20chili%20peppers.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Shalu Sharma",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Green_chili_peppers.jpg"
+    }
   },
   {
     "id": 38,
@@ -76,9 +101,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Cucumber",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://www.tasteofhome.com/wp-content/uploads/2018/06/shutterstock_520879192.jpg?w=1200",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryerson%20Market%20cucumbers%20on%20sale.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Jason Zhang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ryerson_Market_cucumbers_on_sale.jpg"
+    }
   },
   {
     "id": 43,
@@ -86,9 +116,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Green Cabbage",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://go-organic.com.au/wp-content/uploads/2022/01/Freshpoint-green-cabbage.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cabbage%20in%20a%20stack.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Jeffery Martin",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cabbage_in_a_stack.jpg"
+    }
   },
   {
     "id": 48,
@@ -96,9 +131,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Cauliflower",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://www.thespruce.com/thmb/3xv-bplva31jK5D9fYL0_5c9UB0=/4696x0/filters:no_upscale():max_bytes(150000):strip_icc()/how-to-grow-cauliflower-1403494-hero-76cf5f524a564adabb1ac6adfa311482.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stack%20of%20cauliflower%20heads.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Jeffery Martin",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stack_of_cauliflower_heads.jpg"
+    }
   },
   {
     "id": 53,
@@ -106,9 +146,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Spinach",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://cdn.mos.cms.futurecdn.net/atyrpYQoxdoTzmEgu8HMWE-1200-80.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fresh%20Spinach%20leaves.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Charipearl",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fresh_Spinach_leaves.jpg"
+    }
   },
   {
     "id": 58,
@@ -116,9 +161,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Green Beans",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Macro%20of%20Fresh%20Green%20Beans%20Buncis.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Undeka 11",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Macro_of_Fresh_Green_Beans_Buncis.jpg"
+    }
   },
   {
     "id": 63,
@@ -126,9 +176,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Brinjal",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eggplant%203.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "GTSPACE",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eggplant_3.jpg"
+    }
   },
   {
     "id": 68,
@@ -136,9 +191,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Ladies' Finger",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gombo-2025.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Cheikh cherif",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gombo-2025.jpg"
+    }
   },
   {
     "id": 73,
@@ -146,9 +206,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Beetroot",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Beets-Bundle.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Evan-Amos",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beets-Bundle.jpg"
+    }
   },
   {
     "id": 78,
@@ -156,9 +221,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Pumpkin",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pumpkin%20in%20Japan%2C%20cut.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Pocsywe",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pumpkin_in_Japan%2C_cut.jpg"
+    }
   },
   {
     "id": 83,
@@ -166,9 +236,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Lemon",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lemon.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "André Karwath aka Aka",
+      "license": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Lemon.jpg"
+    }
   },
   {
     "id": 88,
@@ -176,9 +251,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Radish",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Daikon%20radish%20-%20Minowase.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Eric Polk",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Daikon_radish_-_Minowase.jpg"
+    }
   },
   {
     "id": 93,
@@ -196,9 +276,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Bitter Gourd",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cucurbitales%20-%20Momordica%20charantia%20-%205.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Emőke Dénes",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cucurbitales_-_Momordica_charantia_-_5.jpg"
+    }
   },
   {
     "id": 103,
@@ -206,9 +291,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Bottle Gourd",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lagenaria%20siceraria-2-yercaud-salem-India.JPG?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Yercaud-elango",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lagenaria_siceraria-2-yercaud-salem-India.JPG"
+    }
   },
   {
     "id": 108,
@@ -216,9 +306,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Ridge Gourd",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ridge%20gourd%20-%20Fl%C3%BCgelgurke%20-%20Luffa%20acutangula.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Sonja Pauen",
+      "license": "CC BY 2.0 de",
+      "source": "https://commons.wikimedia.org/wiki/File:Ridge_gourd_-_Fl%C3%BCgelgurke_-_Luffa_acutangula.jpg"
+    }
   },
   {
     "id": 113,
@@ -226,9 +321,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Snake Gourd",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Snake%20gourd%2C%20kerala.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ramjchandran",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Snake_gourd%2C_kerala.jpg"
+    }
   },
   {
     "id": 118,
@@ -246,9 +346,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Raw Banana",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Banana%20in%20Kerala.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Banana_in_Kerala.jpg"
+    }
   },
   {
     "id": 128,
@@ -256,9 +361,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Sweet Potato",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ipomoea%20batatas%20006.JPG?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Llez",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_006.JPG"
+    }
   },
   {
     "id": 133,
@@ -266,9 +376,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Ginger",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ginger%20Yogic%20Secrets.png?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Yogic Secrets",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ginger_Yogic_Secrets.png"
+    }
   },
   {
     "id": 138,
@@ -276,9 +391,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Garlic",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Garlic%20bulbs%20and%20cloves.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Garlic_bulbs_and_cloves.jpg"
+    }
   },
   {
     "id": 143,
@@ -286,9 +406,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Coriander Leaves",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bunches%20of%20coriander%20leaves.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Kpsudeep",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bunches_of_coriander_leaves.jpg"
+    }
   },
   {
     "id": 148,
@@ -306,9 +431,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Mint Leaves",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mint%20leaves%20raster.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Aviavlad",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mint_leaves_raster.jpg"
+    }
   },
   {
     "id": 158,
@@ -316,9 +446,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Mushrooms",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-01%20Agaricus%20bisporus%2007.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "0x010C",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2016-01_Agaricus_bisporus_07.jpg"
+    }
   },
   {
     "id": 163,
@@ -326,9 +461,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Broccoli",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liat%20Portal%20for%20Foodie%20Disorder%20-%20Fresh%20Broccoli.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "HaJunkiyada",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Fresh_Broccoli.jpg"
+    }
   },
   {
     "id": 168,
@@ -336,9 +476,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Green Capsicum",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Capsicum%20annuum%20fruits%20IMGP0049.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Nikodem Nijaki",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Capsicum_annuum_fruits_IMGP0049.jpg"
+    }
   },
   {
     "id": 173,
@@ -346,9 +491,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Red Capsicum",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Baby%20Bell%20pepper%20Capsicum%20annuum%203.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Baby_Bell_pepper_Capsicum_annuum_3.jpg"
+    }
   },
   {
     "id": 178,
@@ -356,9 +506,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Yellow Capsicum",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Baby%20Bell%20pepper%20Capsicum%20annuum%203.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Baby_Bell_pepper_Capsicum_annuum_3.jpg"
+    }
   },
   {
     "id": 183,
@@ -366,9 +521,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Green Peas",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20pea%20pods.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Fumikas Sagisavas",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Green_pea_pods.jpg"
+    }
   },
   {
     "id": 188,
@@ -376,9 +536,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Sweet Corn",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Boiled%20sweet%20corn%20on%20the%20cob%20in%20Indonesia.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Undeka 11",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Boiled_sweet_corn_on_the_cob_in_Indonesia.jpg"
+    }
   },
   {
     "id": 193,
@@ -416,9 +581,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Ivy Gourd",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivy%20gourd%20of%20Kerala.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ivy_gourd_of_Kerala.jpg"
+    }
   },
   {
     "id": 218,
@@ -446,9 +616,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Spring Onion",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Spring%20onions%20displayed.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Judethedeus",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spring_onions_displayed.jpg"
+    }
   },
   {
     "id": 233,
@@ -506,9 +681,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Colocasia",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Colocasia%20esculenta%20at%20Kadavoor.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Jeevan Jose",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Colocasia_esculenta_at_Kadavoor.jpg"
+    }
   },
   {
     "id": 263,
@@ -516,9 +696,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Elephant Foot Yam",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E0%B4%9A%E0%B5%87%E0%B4%A8%20Elephant%20foot%20yam.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Rameshng",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%9A%E0%B5%87%E0%B4%A8_Elephant_foot_yam.jpg"
+    }
   },
   {
     "id": 268,
@@ -546,9 +731,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Fenugreek Leaves",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Washed%20fenugreek%20leaves%20for%20cooking%20methi-chadachadi.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Subhashish Panigrahi",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Washed_fenugreek_leaves_for_cooking_methi-chadachadi.jpg"
+    }
   },
   {
     "id": 283,
@@ -596,9 +786,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Robusta Banana",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=900&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cavendish%20banana%20from%20Maracaibo.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Wilfredor",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cavendish_banana_from_Maracaibo.jpg"
+    }
   },
   {
     "id": 308,
@@ -606,9 +801,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Nendran Banana",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nedravazhakola.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "ARUNKUMAR P.R",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nedravazhakola.jpg"
+    }
   },
   {
     "id": 313,
@@ -616,9 +816,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Poovan Banana",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Poovan%20pazham.JPG?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Rameshng",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Poovan_pazham.JPG"
+    }
   },
   {
     "id": 318,
@@ -626,9 +831,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Red Banana",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Musa%20acuminata%20(AAA%20Group)%20'Red%20Dacca'%20-%20red%20banana.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Genet",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Musa_acuminata_(AAA_Group)_'Red_Dacca'_-_red_banana.jpg"
+    }
   },
   {
     "id": 323,
@@ -646,9 +856,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Apple",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Apple.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Abhijit Tembhekar",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg"
+    }
   },
   {
     "id": 333,
@@ -656,9 +871,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Green Apple",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Australian%20Granny%20Smith%20Apples.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Maksym Kozlenko",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Australian_Granny_Smith_Apples.jpg"
+    }
   },
   {
     "id": 338,
@@ -666,9 +886,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Orange",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=900&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Orange-Fruit-Pieces.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Evan-Amos",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Orange-Fruit-Pieces.jpg"
+    }
   },
   {
     "id": 343,
@@ -676,9 +901,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Mosambi",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sweet%20limes%20of%20Salem.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Thamizhpparithi Maari",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sweet_limes_of_Salem.jpg"
+    }
   },
   {
     "id": 348,
@@ -686,9 +916,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Mango",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=900&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mangos%20-%20single%20and%20halved.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg"
+    }
   },
   {
     "id": 353,
@@ -716,9 +951,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Grapes",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=900&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20grapes%20(20240716).jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Fumikas Sagisavas",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Green_grapes_(20240716).jpg"
+    }
   },
   {
     "id": 368,
@@ -726,9 +966,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Black Grapes",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Black%20Grapes%20of%20Salem%202.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Thamizhpparithi Maari",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Black_Grapes_of_Salem_2.jpg"
+    }
   },
   {
     "id": 373,
@@ -736,9 +981,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Watermelon",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1563114773-84221bd62daa?auto=format&fit=crop&w=900&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Liat%20Portal%20for%20Foodie%20Disorder%20-%20Watermelon%20slices.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "HaJunkiyada",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Watermelon_slices.jpg"
+    }
   },
   {
     "id": 378,
@@ -746,9 +996,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Papaya",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Papaya%20-%20longitudinal%20section.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Papaya_-_longitudinal_section.jpg"
+    }
   },
   {
     "id": 383,
@@ -756,9 +1011,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Pineapple",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=900&q=80",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pineapple%20fruit%202.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Wilfredor",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pineapple_fruit_2.jpg"
+    }
   },
   {
     "id": 388,
@@ -766,9 +1026,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Pomegranate",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pomegranate%20fruit%20-%20whole%20and%20piece%20with%20arils.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pomegranate_fruit_-_whole_and_piece_with_arils.jpg"
+    }
   },
   {
     "id": 393,
@@ -776,9 +1041,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Guava",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Guava%20ID.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Sakurai Midori",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Guava_ID.jpg"
+    }
   },
   {
     "id": 398,
@@ -786,9 +1056,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Pear",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pear%20DS.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Augustus Binu",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pear_DS.jpg"
+    }
   },
   {
     "id": 403,
@@ -796,9 +1071,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Strawberries",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden%20strawberry%20(Fragaria%20%C3%97%20ananassa)%20single2.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg"
+    }
   },
   {
     "id": 408,
@@ -806,9 +1086,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Jackfruit",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/(Artocarpus%20heterophyllus)%20Jack%20fruits%20on%20Simhachalam%20Hills%2001.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Adityamadhav83",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:(Artocarpus_heterophyllus)_Jack_fruits_on_Simhachalam_Hills_01.jpg"
+    }
   },
   {
     "id": 413,
@@ -816,9 +1101,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Kiwi",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiwi%20(Actinidia%20chinensis)%201%20Luc%20Viatour.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Luc Viatour",
+      "license": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Kiwi_(Actinidia_chinensis)_1_Luc_Viatour.jpg"
+    }
   },
   {
     "id": 418,
@@ -826,9 +1116,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Dragon Fruit",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragon%20Fruit%20cut%20by%20Shyamal.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Shyamal Kumar Chaudhary",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dragon_Fruit_cut_by_Shyamal.jpg"
+    }
   },
   {
     "id": 423,
@@ -836,9 +1131,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Chikoo",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Manilkara%20Zapota%20in%20HK.JPG?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "HK Arun",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Manilkara_Zapota_in_HK.JPG"
+    }
   },
   {
     "id": 428,
@@ -846,9 +1146,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Custard Apple",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sitaphal%20(Custard%20apple)%2C%20India.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Melissa",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sitaphal_(Custard_apple)%2C_India.jpg"
+    }
   },
   {
     "id": 433,
@@ -856,9 +1161,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Avocado",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20Hass%20-%20single%20and%20halved.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Avocado_Hass_-_single_and_halved.jpg"
+    }
   },
   {
     "id": 438,
@@ -876,9 +1186,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Tender Coconut",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tender%20coconut%20image.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Varunarivazhagan",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tender_coconut_image.jpg"
+    }
   },
   {
     "id": 448,
@@ -886,9 +1201,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Muskmelon",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cucumis%20melo%20var.%20reticulatus%20(photo%20by%20Scott%20Bauer).jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "USDA photo by Scott Bauer",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Cucumis_melo_var._reticulatus_(photo_by_Scott_Bauer).jpg"
+    }
   },
   {
     "id": 453,
@@ -896,9 +1216,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Plum",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Red-Plums.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Evan-Amos",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Red-Plums.jpg"
+    }
   },
   {
     "id": 458,
@@ -906,9 +1231,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Peach",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nectarines%201.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "travel oriented",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nectarines_1.jpg"
+    }
   },
   {
     "id": 463,
@@ -916,9 +1246,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Litchi",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lychee%20fruits%20and%20seed.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lychee_fruits_and_seed.jpg"
+    }
   },
   {
     "id": 468,
@@ -926,9 +1261,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Passion Fruit",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Passion%20fruits%20-%20whole%20and%20halved.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Passion_fruits_-_whole_and_halved.jpg"
+    }
   },
   {
     "id": 473,
@@ -936,9 +1276,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Rambutan",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rambutans%20with%20seed.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rambutans_with_seed.jpg"
+    }
   },
   {
     "id": 478,
@@ -946,9 +1291,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Blueberries",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dish%20of%20blueberries.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Petar Milošević",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dish_of_blueberries.jpg"
+    }
   },
   {
     "id": 483,
@@ -966,9 +1316,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Sweet Lime",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sweet%20limes%20of%20Salem.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Thamizhpparithi Maari",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sweet_limes_of_Salem.jpg"
+    }
   },
   {
     "id": 493,
@@ -976,9 +1331,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Indian Gooseberry",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amla%20(Indian%20Gooseberry)%20Juice.JPG?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Deviselvam",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Amla_(Indian_Gooseberry)_Juice.JPG"
+    }
   },
   {
     "id": 498,
@@ -986,9 +1346,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Dates",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DATES%20MEDJOOL.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "ORGANIChouse",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:DATES_MEDJOOL.jpg"
+    }
   },
   {
     "id": 503,
@@ -996,9 +1361,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Figs",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fresh%20figs%20on%20a%20deep%20dish.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Maor X",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fresh_figs_on_a_deep_dish.jpg"
+    }
   },
   {
     "id": 508,
@@ -1016,9 +1386,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Mangosteen",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mangosteens%20-%20whole%20and%20opened.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mangosteens_-_whole_and_opened.jpg"
+    }
   },
   {
     "id": 518,
@@ -1026,9 +1401,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Star Fruit",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Carambola%20Starfruit.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "SMasters",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Carambola_Starfruit.jpg"
+    }
   },
   {
     "id": 523,
@@ -1036,9 +1416,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Persimmon",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fuyu%20Persimmon%20(Diospyros%20Kaki).jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Joe Ravi",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fuyu_Persimmon_(Diospyros_Kaki).jpg"
+    }
   },
   {
     "id": 591,
