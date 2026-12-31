@@ -1891,9 +1891,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Buttermilk",
     "ml": "മോര്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Buttermilk_glass.jpg?width=1000",
     "packSize": "100 ml",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Dr. Satish Upalkar",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buttermilk_glass.jpg"
+    }
   },
   {
     "id": 617,
@@ -1901,9 +1906,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Buttermilk",
     "ml": "മോര്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Buttermilk_glass.jpg?width=1000",
     "packSize": "200 ml",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Dr. Satish Upalkar",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buttermilk_glass.jpg"
+    }
   },
   {
     "id": 618,
@@ -1911,9 +1921,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Buttermilk",
     "ml": "മോര്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Buttermilk_glass.jpg?width=1000",
     "packSize": "500 ml",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Dr. Satish Upalkar",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buttermilk_glass.jpg"
+    }
   },
   {
     "id": 619,
@@ -1921,9 +1936,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Buttermilk",
     "ml": "മോര്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Buttermilk_glass.jpg?width=1000",
     "packSize": "1 L",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Dr. Satish Upalkar",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buttermilk_glass.jpg"
+    }
   },
   {
     "id": 620,
@@ -1931,9 +1951,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Buttermilk",
     "ml": "മോര്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Buttermilk_glass.jpg?width=1000",
     "packSize": "2 L",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Dr. Satish Upalkar",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buttermilk_glass.jpg"
+    }
   },
   {
     "id": 621,
@@ -2241,13 +2266,13 @@ window.RF983_CATALOGUE = [
     "baseName": "Paneer",
     "ml": "പനീർ",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_fromage_cheese_India.jpg?width=1000",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Panir_Paneer_Indian_cheese_fresh.jpg?width=1000",
     "packSize": "100 g",
     "brand": "",
     "imageCredit": {
-      "author": "fugzu",
-      "license": "CC BY 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Paneer_fromage_cheese_India.jpg"
+      "author": "Sonja Pauen (Stanhopea)",
+      "license": "CC BY 2.0 Germany",
+      "source": "https://commons.wikimedia.org/wiki/File:Panir_Paneer_Indian_cheese_fresh.jpg"
     }
   },
   {
@@ -2256,13 +2281,13 @@ window.RF983_CATALOGUE = [
     "baseName": "Paneer",
     "ml": "പനീർ",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_fromage_cheese_India.jpg?width=1000",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Panir_Paneer_Indian_cheese_fresh.jpg?width=1000",
     "packSize": "200 g",
     "brand": "",
     "imageCredit": {
-      "author": "fugzu",
-      "license": "CC BY 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Paneer_fromage_cheese_India.jpg"
+      "author": "Sonja Pauen (Stanhopea)",
+      "license": "CC BY 2.0 Germany",
+      "source": "https://commons.wikimedia.org/wiki/File:Panir_Paneer_Indian_cheese_fresh.jpg"
     }
   },
   {
@@ -2271,13 +2296,13 @@ window.RF983_CATALOGUE = [
     "baseName": "Paneer",
     "ml": "പനീർ",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_fromage_cheese_India.jpg?width=1000",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Panir_Paneer_Indian_cheese_fresh.jpg?width=1000",
     "packSize": "500 g",
     "brand": "",
     "imageCredit": {
-      "author": "fugzu",
-      "license": "CC BY 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Paneer_fromage_cheese_India.jpg"
+      "author": "Sonja Pauen (Stanhopea)",
+      "license": "CC BY 2.0 Germany",
+      "source": "https://commons.wikimedia.org/wiki/File:Panir_Paneer_Indian_cheese_fresh.jpg"
     }
   },
   {
@@ -2286,13 +2311,13 @@ window.RF983_CATALOGUE = [
     "baseName": "Paneer",
     "ml": "പനീർ",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_fromage_cheese_India.jpg?width=1000",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Panir_Paneer_Indian_cheese_fresh.jpg?width=1000",
     "packSize": "1 kg",
     "brand": "",
     "imageCredit": {
-      "author": "fugzu",
-      "license": "CC BY 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Paneer_fromage_cheese_India.jpg"
+      "author": "Sonja Pauen (Stanhopea)",
+      "license": "CC BY 2.0 Germany",
+      "source": "https://commons.wikimedia.org/wiki/File:Panir_Paneer_Indian_cheese_fresh.jpg"
     }
   },
   {
@@ -2301,13 +2326,13 @@ window.RF983_CATALOGUE = [
     "baseName": "Paneer",
     "ml": "പനീർ",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_fromage_cheese_India.jpg?width=1000",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Panir_Paneer_Indian_cheese_fresh.jpg?width=1000",
     "packSize": "2 kg",
     "brand": "",
     "imageCredit": {
-      "author": "fugzu",
-      "license": "CC BY 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Paneer_fromage_cheese_India.jpg"
+      "author": "Sonja Pauen (Stanhopea)",
+      "license": "CC BY 2.0 Germany",
+      "source": "https://commons.wikimedia.org/wiki/File:Panir_Paneer_Indian_cheese_fresh.jpg"
     }
   },
   {
@@ -2316,9 +2341,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Mozzarella Cheese",
     "ml": "മൊസറല്ല ചീസ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Buffalo_Mozzarella.jpg?width=1000",
     "packSize": "100 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Punch Pizza",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buffalo_Mozzarella.jpg"
+    }
   },
   {
     "id": 647,
@@ -2326,9 +2356,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Mozzarella Cheese",
     "ml": "മൊസറല്ല ചീസ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Buffalo_Mozzarella.jpg?width=1000",
     "packSize": "200 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Punch Pizza",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buffalo_Mozzarella.jpg"
+    }
   },
   {
     "id": 648,
@@ -2336,9 +2371,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Mozzarella Cheese",
     "ml": "മൊസറല്ല ചീസ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Buffalo_Mozzarella.jpg?width=1000",
     "packSize": "500 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Punch Pizza",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buffalo_Mozzarella.jpg"
+    }
   },
   {
     "id": 649,
@@ -2346,9 +2386,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Mozzarella Cheese",
     "ml": "മൊസറല്ല ചീസ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Buffalo_Mozzarella.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Punch Pizza",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buffalo_Mozzarella.jpg"
+    }
   },
   {
     "id": 650,
@@ -2356,9 +2401,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Mozzarella Cheese",
     "ml": "മൊസറല്ല ചീസ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Buffalo_Mozzarella.jpg?width=1000",
     "packSize": "2 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Punch Pizza",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buffalo_Mozzarella.jpg"
+    }
   },
   {
     "id": 651,
@@ -2366,9 +2416,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Cheddar Cheese",
     "ml": "ചെഡ്ഡാർ ചീസ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Danish_cheddar_cheese.jpg?width=1000",
     "packSize": "100 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Bob Peters",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Danish_cheddar_cheese.jpg"
+    }
   },
   {
     "id": 652,
@@ -2376,9 +2431,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Cheddar Cheese",
     "ml": "ചെഡ്ഡാർ ചീസ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Danish_cheddar_cheese.jpg?width=1000",
     "packSize": "200 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Bob Peters",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Danish_cheddar_cheese.jpg"
+    }
   },
   {
     "id": 653,
@@ -2386,9 +2446,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Cheddar Cheese",
     "ml": "ചെഡ്ഡാർ ചീസ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Danish_cheddar_cheese.jpg?width=1000",
     "packSize": "500 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Bob Peters",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Danish_cheddar_cheese.jpg"
+    }
   },
   {
     "id": 654,
@@ -2396,9 +2461,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Cheddar Cheese",
     "ml": "ചെഡ്ഡാർ ചീസ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Danish_cheddar_cheese.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Bob Peters",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Danish_cheddar_cheese.jpg"
+    }
   },
   {
     "id": 655,
@@ -2406,9 +2476,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Cheddar Cheese",
     "ml": "ചെഡ്ഡാർ ചീസ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Danish_cheddar_cheese.jpg?width=1000",
     "packSize": "2 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Bob Peters",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Danish_cheddar_cheese.jpg"
+    }
   },
   {
     "id": 656,
@@ -2416,9 +2491,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Processed Cheese Slices",
     "ml": "പ്രോസസ്ഡ് ചീസ് സ്ലൈസുകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Processed_cheese_slices.jpg?width=1000",
     "packSize": "100 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ilmari Karonen (assumed on Commons)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Processed_cheese_slices.jpg"
+    }
   },
   {
     "id": 657,
@@ -2426,9 +2506,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Processed Cheese Slices",
     "ml": "പ്രോസസ്ഡ് ചീസ് സ്ലൈസുകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Processed_cheese_slices.jpg?width=1000",
     "packSize": "200 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ilmari Karonen (assumed on Commons)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Processed_cheese_slices.jpg"
+    }
   },
   {
     "id": 658,
@@ -2436,9 +2521,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Processed Cheese Slices",
     "ml": "പ്രോസസ്ഡ് ചീസ് സ്ലൈസുകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Processed_cheese_slices.jpg?width=1000",
     "packSize": "500 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ilmari Karonen (assumed on Commons)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Processed_cheese_slices.jpg"
+    }
   },
   {
     "id": 659,
@@ -2446,9 +2536,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Processed Cheese Slices",
     "ml": "പ്രോസസ്ഡ് ചീസ് സ്ലൈസുകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Processed_cheese_slices.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ilmari Karonen (assumed on Commons)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Processed_cheese_slices.jpg"
+    }
   },
   {
     "id": 660,
@@ -2456,9 +2551,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Processed Cheese Slices",
     "ml": "പ്രോസസ്ഡ് ചീസ് സ്ലൈസുകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Processed_cheese_slices.jpg?width=1000",
     "packSize": "2 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ilmari Karonen (assumed on Commons)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Processed_cheese_slices.jpg"
+    }
   },
   {
     "id": 661,
@@ -2566,9 +2666,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Whipping Cream",
     "ml": "വിപ്പിംഗ് ക്രീം",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Whipping_Cream.jpg?width=1000",
     "packSize": "100 ml",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Bradley Gordon",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Whipping_Cream.jpg"
+    }
   },
   {
     "id": 672,
@@ -2576,9 +2681,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Whipping Cream",
     "ml": "വിപ്പിംഗ് ക്രീം",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Whipping_Cream.jpg?width=1000",
     "packSize": "200 ml",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Bradley Gordon",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Whipping_Cream.jpg"
+    }
   },
   {
     "id": 673,
@@ -2586,9 +2696,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Whipping Cream",
     "ml": "വിപ്പിംഗ് ക്രീം",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Whipping_Cream.jpg?width=1000",
     "packSize": "500 ml",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Bradley Gordon",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Whipping_Cream.jpg"
+    }
   },
   {
     "id": 674,
@@ -2596,9 +2711,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Whipping Cream",
     "ml": "വിപ്പിംഗ് ക്രീം",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Whipping_Cream.jpg?width=1000",
     "packSize": "1 L",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Bradley Gordon",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Whipping_Cream.jpg"
+    }
   },
   {
     "id": 675,
@@ -2606,9 +2726,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Whipping Cream",
     "ml": "വിപ്പിംഗ് ക്രീം",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Whipping_Cream.jpg?width=1000",
     "packSize": "2 L",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Bradley Gordon",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Whipping_Cream.jpg"
+    }
   },
   {
     "id": 676,
@@ -2766,9 +2891,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Brown Eggs",
     "ml": "തവിട്ട് മുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fresh_brown_eggs_arranged_in_a_carton_on_wooden_kitchen_counter_ready_for_cooking_or_baking.jpg?width=1000",
     "packSize": "6 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fresh_brown_eggs_arranged_in_a_carton_on_wooden_kitchen_counter_ready_for_cooking_or_baking.jpg"
+    }
   },
   {
     "id": 687,
@@ -2776,9 +2906,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Brown Eggs",
     "ml": "തവിട്ട് മുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fresh_brown_eggs_arranged_in_a_carton_on_wooden_kitchen_counter_ready_for_cooking_or_baking.jpg?width=1000",
     "packSize": "12 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fresh_brown_eggs_arranged_in_a_carton_on_wooden_kitchen_counter_ready_for_cooking_or_baking.jpg"
+    }
   },
   {
     "id": 688,
@@ -2786,9 +2921,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Brown Eggs",
     "ml": "തവിട്ട് മുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fresh_brown_eggs_arranged_in_a_carton_on_wooden_kitchen_counter_ready_for_cooking_or_baking.jpg?width=1000",
     "packSize": "18 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fresh_brown_eggs_arranged_in_a_carton_on_wooden_kitchen_counter_ready_for_cooking_or_baking.jpg"
+    }
   },
   {
     "id": 689,
@@ -2796,9 +2936,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Brown Eggs",
     "ml": "തവിട്ട് മുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fresh_brown_eggs_arranged_in_a_carton_on_wooden_kitchen_counter_ready_for_cooking_or_baking.jpg?width=1000",
     "packSize": "30 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fresh_brown_eggs_arranged_in_a_carton_on_wooden_kitchen_counter_ready_for_cooking_or_baking.jpg"
+    }
   },
   {
     "id": 690,
@@ -2806,9 +2951,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Brown Eggs",
     "ml": "തവിട്ട് മുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fresh_brown_eggs_arranged_in_a_carton_on_wooden_kitchen_counter_ready_for_cooking_or_baking.jpg?width=1000",
     "packSize": "1 pack",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fresh_brown_eggs_arranged_in_a_carton_on_wooden_kitchen_counter_ready_for_cooking_or_baking.jpg"
+    }
   },
   {
     "id": 691,
@@ -2816,9 +2966,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Quail Eggs",
     "ml": "കാടമുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Quail_Eggs.jpg?width=1000",
     "packSize": "6 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Mashkawat.ahsan",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Quail_Eggs.jpg"
+    }
   },
   {
     "id": 692,
@@ -2826,9 +2981,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Quail Eggs",
     "ml": "കാടമുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Quail_Eggs.jpg?width=1000",
     "packSize": "12 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Mashkawat.ahsan",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Quail_Eggs.jpg"
+    }
   },
   {
     "id": 693,
@@ -2836,9 +2996,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Quail Eggs",
     "ml": "കാടമുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Quail_Eggs.jpg?width=1000",
     "packSize": "18 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Mashkawat.ahsan",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Quail_Eggs.jpg"
+    }
   },
   {
     "id": 694,
@@ -2846,9 +3011,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Quail Eggs",
     "ml": "കാടമുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Quail_Eggs.jpg?width=1000",
     "packSize": "30 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Mashkawat.ahsan",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Quail_Eggs.jpg"
+    }
   },
   {
     "id": 695,
@@ -2856,9 +3026,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Quail Eggs",
     "ml": "കാടമുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Quail_Eggs.jpg?width=1000",
     "packSize": "1 pack",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Mashkawat.ahsan",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Quail_Eggs.jpg"
+    }
   },
   {
     "id": 698,
