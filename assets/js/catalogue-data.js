@@ -24847,9 +24847,9 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3097,
-    "name": "Milma Homogenized Toned Milk · 450 ml",
-    "baseName": "Milma Homogenized Toned Milk",
-    "ml": "മിൽമ ഹോമോജനൈസ്ഡ് ടോൺഡ് പാൽ",
+    "name": "Milma Prime Homogenized Toned Milk · 450 ml",
+    "baseName": "Milma Prime Homogenized Toned Milk",
+    "ml": "മിൽമ പ്രൈം ഹോമോജനൈസ്ഡ് ടോൺഡ് പാൽ",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/April2023/mj1Eoa0IC2SkuxgdI8Na.png",
     "packSize": "450 ml",
@@ -24857,9 +24857,9 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3098,
-    "name": "Milma Homogenized Toned Milk · 450 ml",
-    "baseName": "Milma Homogenized Toned Milk",
-    "ml": "മിൽമ ഹോമോജനൈസ്ഡ് ടോൺഡ് പാൽ",
+    "name": "Milma Prime Homogenized Toned Milk · 450 ml",
+    "baseName": "Milma Prime Homogenized Toned Milk",
+    "ml": "മിൽമ പ്രൈം ഹോമോജനൈസ്ഡ് ടോൺഡ് പാൽ",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/April2023/mj1Eoa0IC2SkuxgdI8Na.png",
     "packSize": "450 ml",
@@ -24867,9 +24867,9 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3099,
-    "name": "Milma Toned Milk · 500 ml",
-    "baseName": "Milma Toned Milk",
-    "ml": "മിൽമ ടോൺഡ് പാൽ",
+    "name": "Milma Choice Toned Milk · 500 ml",
+    "baseName": "Milma Choice Toned Milk",
+    "ml": "മിൽമ ചോയ്സ് ടോൺഡ് പാൽ",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/April2023/LLugkSa16RcStlikYZV6.png",
     "packSize": "500 ml",
@@ -25413,6 +25413,16 @@ window.RF983_CATALOGUE = [
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/July2022/585Nc6BuG8rrRj4JkQRS.jpg",
     "packSize": "200 ml",
+    "brand": "Milma"
+  },
+  {
+    "id": 3154,
+    "name": "Milma Prime Homogenized Toned Milk · 465 ml",
+    "baseName": "Milma Prime Homogenized Toned Milk",
+    "ml": "മിൽമ പ്രൈം ഹോോമോജനൈസ്ഡ് ടോൺഡ് പാൽ",
+    "category": "Dairy & Eggs",
+    "image": "https://milma.com/storage/products/April2023/skX4m6hosNmxsWR4c0wP.png",
+    "packSize": "465 ml",
     "brand": "Milma"
   }
 ];
