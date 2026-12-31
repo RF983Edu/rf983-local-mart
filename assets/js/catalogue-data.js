@@ -25121,7 +25121,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Cheese Slices",
     "ml": "മിൽമ ചീസ് സ്ലൈസുകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://milma.com/storage/products/April2025/HVZzdBj425rkTh4yEOUB.jpg",
+    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "100 g",
     "brand": "Milma"
   },
@@ -25131,7 +25131,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Cheese Spread",
     "ml": "മിൽമ ചീസ് സ്പ്രെഡ്",
     "category": "Dairy & Eggs",
-    "image": "https://milma.com/storage/products/April2025/HVZzdBj425rkTh4yEOUB.jpg",
+    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "100 g",
     "brand": "Milma"
   },
