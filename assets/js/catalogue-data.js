@@ -1566,9 +1566,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Fresh Cow Milk",
     "ml": "പശുവിൻ പാൽ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Milk_in_a_glass.JPG?width=1000",
     "packSize": "100 ml",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Meganbeckett27",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Milk_in_a_glass.JPG"
+    }
   },
   {
     "id": 592,
@@ -1576,9 +1581,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Fresh Cow Milk",
     "ml": "പശുവിൻ പാൽ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Milk_in_a_glass.JPG?width=1000",
     "packSize": "200 ml",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Meganbeckett27",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Milk_in_a_glass.JPG"
+    }
   },
   {
     "id": 593,
@@ -1586,9 +1596,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Fresh Cow Milk",
     "ml": "പശുവിൻ പാൽ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Milk_in_a_glass.JPG?width=1000",
     "packSize": "500 ml",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Meganbeckett27",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Milk_in_a_glass.JPG"
+    }
   },
   {
     "id": 594,
@@ -1596,9 +1611,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Fresh Cow Milk",
     "ml": "പശുവിൻ പാൽ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Milk_in_a_glass.JPG?width=1000",
     "packSize": "1 L",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Meganbeckett27",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Milk_in_a_glass.JPG"
+    }
   },
   {
     "id": 595,
@@ -1606,9 +1626,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Fresh Cow Milk",
     "ml": "പശുവിൻ പാൽ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Milk_in_a_glass.JPG?width=1000",
     "packSize": "2 L",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Meganbeckett27",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Milk_in_a_glass.JPG"
+    }
   },
   {
     "id": 596,
@@ -1666,9 +1691,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Curd",
     "ml": "തൈര്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
     "packSize": "100 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Nithyasrm",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Perfect_Curd_yoghurt_picture.JPG"
+    }
   },
   {
     "id": 602,
@@ -1676,9 +1706,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Curd",
     "ml": "തൈര്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
     "packSize": "200 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Nithyasrm",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Perfect_Curd_yoghurt_picture.JPG"
+    }
   },
   {
     "id": 603,
@@ -1686,9 +1721,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Curd",
     "ml": "തൈര്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
     "packSize": "500 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Nithyasrm",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Perfect_Curd_yoghurt_picture.JPG"
+    }
   },
   {
     "id": 604,
@@ -1696,9 +1736,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Curd",
     "ml": "തൈര്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Nithyasrm",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Perfect_Curd_yoghurt_picture.JPG"
+    }
   },
   {
     "id": 605,
@@ -1706,9 +1751,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Curd",
     "ml": "തൈര്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
     "packSize": "2 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Nithyasrm",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Perfect_Curd_yoghurt_picture.JPG"
+    }
   },
   {
     "id": 606,
@@ -1766,9 +1816,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Plain Yogurt",
     "ml": "പ്ലെയിൻ യോഗർട്ട്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
     "packSize": "100 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Nithyasrm",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Perfect_Curd_yoghurt_picture.JPG"
+    }
   },
   {
     "id": 612,
@@ -1776,9 +1831,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Plain Yogurt",
     "ml": "പ്ലെയിൻ യോഗർട്ട്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
     "packSize": "200 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Nithyasrm",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Perfect_Curd_yoghurt_picture.JPG"
+    }
   },
   {
     "id": 613,
@@ -1786,9 +1846,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Plain Yogurt",
     "ml": "പ്ലെയിൻ യോഗർട്ട്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
     "packSize": "500 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Nithyasrm",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Perfect_Curd_yoghurt_picture.JPG"
+    }
   },
   {
     "id": 614,
@@ -1796,9 +1861,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Plain Yogurt",
     "ml": "പ്ലെയിൻ യോഗർട്ട്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Nithyasrm",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Perfect_Curd_yoghurt_picture.JPG"
+    }
   },
   {
     "id": 615,
@@ -1806,9 +1876,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Plain Yogurt",
     "ml": "പ്ലെയിൻ യോഗർട്ട്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
     "packSize": "2 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Nithyasrm",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Perfect_Curd_yoghurt_picture.JPG"
+    }
   },
   {
     "id": 616,
@@ -1866,9 +1941,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Butter",
     "ml": "വെണ്ണ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_of_butter_in_butter_dish.jpg?width=1000",
     "packSize": "100 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Qwertyxp2000",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+    }
   },
   {
     "id": 622,
@@ -1876,9 +1956,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Butter",
     "ml": "വെണ്ണ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_of_butter_in_butter_dish.jpg?width=1000",
     "packSize": "200 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Qwertyxp2000",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+    }
   },
   {
     "id": 623,
@@ -1886,9 +1971,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Butter",
     "ml": "വെണ്ണ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_of_butter_in_butter_dish.jpg?width=1000",
     "packSize": "500 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Qwertyxp2000",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+    }
   },
   {
     "id": 624,
@@ -1896,9 +1986,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Butter",
     "ml": "വെണ്ണ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_of_butter_in_butter_dish.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Qwertyxp2000",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+    }
   },
   {
     "id": 625,
@@ -1906,9 +2001,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Butter",
     "ml": "വെണ്ണ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_of_butter_in_butter_dish.jpg?width=1000",
     "packSize": "2 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Qwertyxp2000",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+    }
   },
   {
     "id": 626,
@@ -1916,9 +2016,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Salted Butter",
     "ml": "ഉപ്പിട്ട വെണ്ണ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_of_butter_in_butter_dish.jpg?width=1000",
     "packSize": "100 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Qwertyxp2000",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+    }
   },
   {
     "id": 627,
@@ -1926,9 +2031,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Salted Butter",
     "ml": "ഉപ്പിട്ട വെണ്ണ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_of_butter_in_butter_dish.jpg?width=1000",
     "packSize": "200 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Qwertyxp2000",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+    }
   },
   {
     "id": 628,
@@ -1936,9 +2046,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Salted Butter",
     "ml": "ഉപ്പിട്ട വെണ്ണ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_of_butter_in_butter_dish.jpg?width=1000",
     "packSize": "500 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Qwertyxp2000",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+    }
   },
   {
     "id": 629,
@@ -1946,9 +2061,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Salted Butter",
     "ml": "ഉപ്പിട്ട വെണ്ണ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_of_butter_in_butter_dish.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Qwertyxp2000",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+    }
   },
   {
     "id": 630,
@@ -1956,9 +2076,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Salted Butter",
     "ml": "ഉപ്പിട്ട വെണ്ണ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_of_butter_in_butter_dish.jpg?width=1000",
     "packSize": "2 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Qwertyxp2000",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+    }
   },
   {
     "id": 631,
@@ -1966,9 +2091,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Unsalted Butter",
     "ml": "ഉപ്പില്ലാത്ത വെണ്ണ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_of_butter_in_butter_dish.jpg?width=1000",
     "packSize": "100 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Qwertyxp2000",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+    }
   },
   {
     "id": 632,
@@ -1976,9 +2106,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Unsalted Butter",
     "ml": "ഉപ്പില്ലാത്ത വെണ്ണ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_of_butter_in_butter_dish.jpg?width=1000",
     "packSize": "200 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Qwertyxp2000",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+    }
   },
   {
     "id": 633,
@@ -1986,9 +2121,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Unsalted Butter",
     "ml": "ഉപ്പില്ലാത്ത വെണ്ണ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_of_butter_in_butter_dish.jpg?width=1000",
     "packSize": "500 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Qwertyxp2000",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+    }
   },
   {
     "id": 634,
@@ -1996,9 +2136,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Unsalted Butter",
     "ml": "ഉപ്പില്ലാത്ത വെണ്ണ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_of_butter_in_butter_dish.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Qwertyxp2000",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+    }
   },
   {
     "id": 635,
@@ -2006,9 +2151,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Unsalted Butter",
     "ml": "ഉപ്പില്ലാത്ത വെണ്ണ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_of_butter_in_butter_dish.jpg?width=1000",
     "packSize": "2 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Qwertyxp2000",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Block_of_butter_in_butter_dish.jpg"
+    }
   },
   {
     "id": 636,
@@ -2016,9 +2166,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Ghee",
     "ml": "നെയ്യ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Home_made_Ghee.jpg?width=1000",
     "packSize": "100 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Neha Sonal",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Home_made_Ghee.jpg"
+    }
   },
   {
     "id": 637,
@@ -2026,9 +2181,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Ghee",
     "ml": "നെയ്യ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Home_made_Ghee.jpg?width=1000",
     "packSize": "200 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Neha Sonal",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Home_made_Ghee.jpg"
+    }
   },
   {
     "id": 638,
@@ -2036,9 +2196,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Ghee",
     "ml": "നെയ്യ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Home_made_Ghee.jpg?width=1000",
     "packSize": "500 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Neha Sonal",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Home_made_Ghee.jpg"
+    }
   },
   {
     "id": 639,
@@ -2046,9 +2211,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Ghee",
     "ml": "നെയ്യ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Home_made_Ghee.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Neha Sonal",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Home_made_Ghee.jpg"
+    }
   },
   {
     "id": 640,
@@ -2056,9 +2226,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Ghee",
     "ml": "നെയ്യ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Home_made_Ghee.jpg?width=1000",
     "packSize": "2 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Neha Sonal",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Home_made_Ghee.jpg"
+    }
   },
   {
     "id": 641,
@@ -2066,9 +2241,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Paneer",
     "ml": "പനീർ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_fromage_cheese_India.jpg?width=1000",
     "packSize": "100 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "fugzu",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Paneer_fromage_cheese_India.jpg"
+    }
   },
   {
     "id": 642,
@@ -2076,9 +2256,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Paneer",
     "ml": "പനീർ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_fromage_cheese_India.jpg?width=1000",
     "packSize": "200 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "fugzu",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Paneer_fromage_cheese_India.jpg"
+    }
   },
   {
     "id": 643,
@@ -2086,9 +2271,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Paneer",
     "ml": "പനീർ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_fromage_cheese_India.jpg?width=1000",
     "packSize": "500 g",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "fugzu",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Paneer_fromage_cheese_India.jpg"
+    }
   },
   {
     "id": 644,
@@ -2096,9 +2286,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Paneer",
     "ml": "പനീർ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_fromage_cheese_India.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "fugzu",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Paneer_fromage_cheese_India.jpg"
+    }
   },
   {
     "id": 645,
@@ -2106,9 +2301,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Paneer",
     "ml": "പനീർ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_fromage_cheese_India.jpg?width=1000",
     "packSize": "2 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "fugzu",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Paneer_fromage_cheese_India.jpg"
+    }
   },
   {
     "id": 646,
@@ -2416,9 +2616,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Farm Eggs",
     "ml": "ഫാം മുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eggsineggcarton.jpg?width=1000",
     "packSize": "6 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Doggo19292",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Eggsineggcarton.jpg"
+    }
   },
   {
     "id": 677,
@@ -2426,9 +2631,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Farm Eggs",
     "ml": "ഫാം മുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eggsineggcarton.jpg?width=1000",
     "packSize": "12 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Doggo19292",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Eggsineggcarton.jpg"
+    }
   },
   {
     "id": 678,
@@ -2436,9 +2646,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Farm Eggs",
     "ml": "ഫാം മുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eggsineggcarton.jpg?width=1000",
     "packSize": "18 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Doggo19292",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Eggsineggcarton.jpg"
+    }
   },
   {
     "id": 679,
@@ -2446,9 +2661,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Farm Eggs",
     "ml": "ഫാം മുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eggsineggcarton.jpg?width=1000",
     "packSize": "30 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Doggo19292",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Eggsineggcarton.jpg"
+    }
   },
   {
     "id": 680,
@@ -2456,9 +2676,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Farm Eggs",
     "ml": "ഫാം മുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eggsineggcarton.jpg?width=1000",
     "packSize": "1 pack",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Doggo19292",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Eggsineggcarton.jpg"
+    }
   },
   {
     "id": 681,
@@ -2466,9 +2691,14 @@ window.RF983_CATALOGUE = [
     "baseName": "White Eggs",
     "ml": "വെളുത്ത മുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eggsineggcarton.jpg?width=1000",
     "packSize": "6 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Doggo19292",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Eggsineggcarton.jpg"
+    }
   },
   {
     "id": 682,
@@ -2476,9 +2706,14 @@ window.RF983_CATALOGUE = [
     "baseName": "White Eggs",
     "ml": "വെളുത്ത മുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eggsineggcarton.jpg?width=1000",
     "packSize": "12 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Doggo19292",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Eggsineggcarton.jpg"
+    }
   },
   {
     "id": 683,
@@ -2486,9 +2721,14 @@ window.RF983_CATALOGUE = [
     "baseName": "White Eggs",
     "ml": "വെളുത്ത മുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eggsineggcarton.jpg?width=1000",
     "packSize": "18 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Doggo19292",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Eggsineggcarton.jpg"
+    }
   },
   {
     "id": 684,
@@ -2496,9 +2736,14 @@ window.RF983_CATALOGUE = [
     "baseName": "White Eggs",
     "ml": "വെളുത്ത മുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eggsineggcarton.jpg?width=1000",
     "packSize": "30 pieces",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Doggo19292",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Eggsineggcarton.jpg"
+    }
   },
   {
     "id": 685,
@@ -2506,9 +2751,14 @@ window.RF983_CATALOGUE = [
     "baseName": "White Eggs",
     "ml": "വെളുത്ത മുട്ടകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eggsineggcarton.jpg?width=1000",
     "packSize": "1 pack",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Doggo19292",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Eggsineggcarton.jpg"
+    }
   },
   {
     "id": 686,
