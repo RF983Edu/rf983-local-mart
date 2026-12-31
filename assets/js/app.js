@@ -31,7 +31,9 @@ function commonsCandidateScore(title,nameTerms,brandTerms){const t=String(title|
 async function findCommonsProductPhoto(name,brand){
  const key=(brand+" "+name).trim();
  if(commonsPhotoCache.has(key))return commonsPhotoCache.get(key);
- const nameTerms=photoTerms(name),brandTerms=photoTerms(brand);
+ const brandTerms=photoTerms(brand);
+ const brandWords=new Set(brandTerms);
+ const nameTerms=photoTerms(name).filter(term=>!brandWords.has(term));
  if(!nameTerms.length||/\bknife\b/i.test(name))return null;
  const q=encodeURIComponent("filetype:bitmap "+key);
  const url="https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch="+q+"&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=1000&format=json&origin=*";
