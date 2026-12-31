@@ -24907,42 +24907,42 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3103,
-    "name": "Milma Cow Milk · 500 ml",
+    "name": "Milma Cow Milk · 450 ml",
     "baseName": "Milma Cow Milk",
     "ml": "മിൽമ പശുവിൻ പാൽ",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/July2022/H3LGEogFrjTTGW9kbH8B.jpg",
-    "packSize": "500 ml",
+    "packSize": "450 ml",
     "brand": "Milma"
   },
   {
     "id": 3104,
-    "name": "Milma Long-life Milk",
+    "name": "Milma Long-life Milk · 500 ml",
     "baseName": "Milma Long-life Milk",
     "ml": "മിൽമ ലോംഗ് ലൈഫ് പാൽ",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/July2022/zo19o3oSSkw2CSRFjc4t.jpg",
-    "packSize": "Pack size to confirm",
+    "packSize": "500 ml",
     "brand": "Milma"
   },
   {
     "id": 3105,
-    "name": "Milma Lite UHT Milk · 100 ml",
+    "name": "Milma Lite UHT Milk · 450 ml",
     "baseName": "Milma Lite UHT Milk",
     "ml": "മിൽമ ലൈറ്റ് യു.എച്ച്.ടി. പാൽ",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/July2022/gmi6avRiP8FtKckhsH9J.jpg",
-    "packSize": "100 ml",
+    "packSize": "450 ml",
     "brand": "Milma"
   },
   {
     "id": 3106,
-    "name": "Milma D'lite Plus Flavoured Milk",
+    "name": "Milma D'lite Plus Flavoured Milk · 180 ml",
     "baseName": "Milma D'lite Plus Flavoured Milk",
     "ml": "മിൽമ ഡിലൈറ്റ് പ്ലസ് ഫ്ലേവേർഡ് മിൽക്ക്",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/July2022/1XtKXeWpHxNA4D1xu4QX.jpg",
-    "packSize": "Pack size to confirm",
+    "packSize": "180 ml",
     "brand": "Milma"
   },
   {
@@ -25351,7 +25351,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Jooy Flavoured Milk",
     "ml": "മിൽമ ജൂയ് ഫ്ലേവേർഡ് മിൽക്ക്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://milma.com/storage/products/August2023/Ytl05gnqwPEvDN5NTHL9.png",
     "packSize": "Pack size to confirm",
     "brand": "Milma"
   },
@@ -25361,7 +25361,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Plus Flavoured Milk - Orange",
     "ml": "മിൽമ പ്ലസ് ഓറഞ്ച് ഫ്ലേവേർഡ് മിൽക്ക്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://milma.com/storage/products/July2022/585Nc6BuG8rrRj4JkQRS.jpg",
     "packSize": "200 ml",
     "brand": "Milma"
   },
@@ -25371,7 +25371,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Plus Flavoured Milk - Pineapple",
     "ml": "മിൽമ പ്ലസ് പൈനാപ്പിൾ ഫ്ലേവേർഡ് മിൽക്ക്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://milma.com/storage/products/July2022/585Nc6BuG8rrRj4JkQRS.jpg",
     "packSize": "200 ml",
     "brand": "Milma"
   },
@@ -25381,7 +25381,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Plus Flavoured Milk - Chocolate",
     "ml": "മിൽമ പ്ലസ് ചോക്ലേറ്റ് ഫ്ലേവേർഡ് മിൽക്ക്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://milma.com/storage/products/July2022/585Nc6BuG8rrRj4JkQRS.jpg",
     "packSize": "200 ml",
     "brand": "Milma"
   },
@@ -25391,7 +25391,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Plus Flavoured Milk - Cardamom",
     "ml": "മിൽമ പ്ലസ് ഏലക്ക ഫ്ലേവേർഡ് മിൽക്ക്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://milma.com/storage/products/July2022/585Nc6BuG8rrRj4JkQRS.jpg",
     "packSize": "200 ml",
     "brand": "Milma"
   },
@@ -25401,7 +25401,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Plus Flavoured Milk - Strawberry",
     "ml": "മിൽമ പ്ലസ് സ്ട്രോബെറി ഫ്ലേവേർഡ് മിൽക്ക്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://milma.com/storage/products/July2022/585Nc6BuG8rrRj4JkQRS.jpg",
     "packSize": "200 ml",
     "brand": "Milma"
   },
@@ -25411,7 +25411,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Plus Flavoured Milk - Mango",
     "ml": "മിൽമ പ്ലസ് മാങ്ങ ഫ്ലേവേർഡ് മിൽക്ക്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://milma.com/storage/products/July2022/585Nc6BuG8rrRj4JkQRS.jpg",
     "packSize": "200 ml",
     "brand": "Milma"
   }
