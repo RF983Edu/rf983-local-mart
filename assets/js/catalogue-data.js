@@ -891,13 +891,13 @@ window.RF983_CATALOGUE = [
     "baseName": "Robusta Banana",
     "ml": "",
     "category": "Fruits",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cavendish%20banana%20from%20Maracaibo.jpg?width=1000",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Robusta_banana.jpg?width=1000",
     "packSize": "1 kg",
     "brand": "",
     "imageCredit": {
-      "author": "Wilfredor",
-      "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Cavendish_banana_from_Maracaibo.jpg"
+      "author": "Varghesepunnamada",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Robusta_banana.jpg"
     }
   },
   {
