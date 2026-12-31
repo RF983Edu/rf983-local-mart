@@ -14862,6 +14862,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2141,
+    "name": "Bathing Soap · 50 g",
+    "baseName": "Bathing Soap",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 g",
+    "brand": ""
+  },
+  {
+    "id": 2142,
     "name": "Bathing Soap · 100 g",
     "baseName": "Bathing Soap",
     "ml": "",
@@ -14871,7 +14881,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2142,
+    "id": 2143,
     "name": "Bathing Soap · 200 g",
     "baseName": "Bathing Soap",
     "ml": "",
@@ -14881,23 +14891,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2143,
+    "id": 2144,
     "name": "Bathing Soap · 500 g",
     "baseName": "Bathing Soap",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": ""
-  },
-  {
-    "id": 2144,
-    "name": "Bathing Soap · 1 kg",
-    "baseName": "Bathing Soap",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": ""
   },
   {
@@ -14912,6 +14912,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2146,
+    "name": "Handwash Liquid · 50 ml",
+    "baseName": "Handwash Liquid",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 ml",
+    "brand": ""
+  },
+  {
+    "id": 2147,
     "name": "Handwash Liquid · 100 ml",
     "baseName": "Handwash Liquid",
     "ml": "",
@@ -14921,7 +14931,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2147,
+    "id": 2148,
     "name": "Handwash Liquid · 200 ml",
     "baseName": "Handwash Liquid",
     "ml": "",
@@ -14931,7 +14941,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2148,
+    "id": 2149,
     "name": "Handwash Liquid · 500 ml",
     "baseName": "Handwash Liquid",
     "ml": "",
@@ -14941,7 +14951,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2149,
+    "id": 2150,
     "name": "Handwash Liquid · 1 L",
     "baseName": "Handwash Liquid",
     "ml": "",
@@ -14951,17 +14961,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2150,
-    "name": "Handwash Liquid · 1 piece",
-    "baseName": "Handwash Liquid",
+    "id": 2151,
+    "name": "Hand Sanitizer · 50 ml",
+    "baseName": "Hand Sanitizer",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
+    "packSize": "50 ml",
     "brand": ""
   },
   {
-    "id": 2151,
+    "id": 2152,
     "name": "Hand Sanitizer · 100 ml",
     "baseName": "Hand Sanitizer",
     "ml": "",
@@ -14971,7 +14981,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2152,
+    "id": 2153,
     "name": "Hand Sanitizer · 200 ml",
     "baseName": "Hand Sanitizer",
     "ml": "",
@@ -14981,7 +14991,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2153,
+    "id": 2154,
     "name": "Hand Sanitizer · 500 ml",
     "baseName": "Hand Sanitizer",
     "ml": "",
@@ -14991,7 +15001,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2154,
+    "id": 2155,
     "name": "Hand Sanitizer · 1 L",
     "baseName": "Hand Sanitizer",
     "ml": "",
@@ -15001,17 +15011,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2155,
-    "name": "Hand Sanitizer · 1 piece",
-    "baseName": "Hand Sanitizer",
+    "id": 2156,
+    "name": "Shampoo · 50 ml",
+    "baseName": "Shampoo",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
+    "packSize": "50 ml",
     "brand": ""
   },
   {
-    "id": 2156,
+    "id": 2157,
     "name": "Shampoo · 100 ml",
     "baseName": "Shampoo",
     "ml": "",
@@ -15021,7 +15031,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2157,
+    "id": 2158,
     "name": "Shampoo · 200 ml",
     "baseName": "Shampoo",
     "ml": "",
@@ -15031,7 +15041,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2158,
+    "id": 2159,
     "name": "Shampoo · 500 ml",
     "baseName": "Shampoo",
     "ml": "",
@@ -15041,7 +15051,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2159,
+    "id": 2160,
     "name": "Shampoo · 1 L",
     "baseName": "Shampoo",
     "ml": "",
@@ -15051,17 +15061,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2160,
-    "name": "Shampoo · 1 piece",
-    "baseName": "Shampoo",
+    "id": 2161,
+    "name": "Anti-Dandruff Shampoo · 50 ml",
+    "baseName": "Anti-Dandruff Shampoo",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
+    "packSize": "50 ml",
     "brand": ""
   },
   {
-    "id": 2161,
+    "id": 2162,
     "name": "Anti-Dandruff Shampoo · 100 ml",
     "baseName": "Anti-Dandruff Shampoo",
     "ml": "",
@@ -15071,7 +15081,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2162,
+    "id": 2163,
     "name": "Anti-Dandruff Shampoo · 200 ml",
     "baseName": "Anti-Dandruff Shampoo",
     "ml": "",
@@ -15081,7 +15091,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2163,
+    "id": 2164,
     "name": "Anti-Dandruff Shampoo · 500 ml",
     "baseName": "Anti-Dandruff Shampoo",
     "ml": "",
@@ -15091,7 +15101,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2164,
+    "id": 2165,
     "name": "Anti-Dandruff Shampoo · 1 L",
     "baseName": "Anti-Dandruff Shampoo",
     "ml": "",
@@ -15101,17 +15111,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2165,
-    "name": "Anti-Dandruff Shampoo · 1 piece",
-    "baseName": "Anti-Dandruff Shampoo",
+    "id": 2166,
+    "name": "Conditioner · 50 ml",
+    "baseName": "Conditioner",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
+    "packSize": "50 ml",
     "brand": ""
   },
   {
-    "id": 2166,
+    "id": 2167,
     "name": "Conditioner · 100 ml",
     "baseName": "Conditioner",
     "ml": "",
@@ -15121,7 +15131,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2167,
+    "id": 2168,
     "name": "Conditioner · 200 ml",
     "baseName": "Conditioner",
     "ml": "",
@@ -15131,7 +15141,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2168,
+    "id": 2169,
     "name": "Conditioner · 500 ml",
     "baseName": "Conditioner",
     "ml": "",
@@ -15141,7 +15151,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2169,
+    "id": 2170,
     "name": "Conditioner · 1 L",
     "baseName": "Conditioner",
     "ml": "",
@@ -15151,17 +15161,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2170,
-    "name": "Conditioner · 1 piece",
-    "baseName": "Conditioner",
+    "id": 2171,
+    "name": "Hair Oil · 50 ml",
+    "baseName": "Hair Oil",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
+    "packSize": "50 ml",
     "brand": ""
   },
   {
-    "id": 2171,
+    "id": 2172,
     "name": "Hair Oil · 100 ml",
     "baseName": "Hair Oil",
     "ml": "",
@@ -15171,7 +15181,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2172,
+    "id": 2173,
     "name": "Hair Oil · 200 ml",
     "baseName": "Hair Oil",
     "ml": "",
@@ -15181,7 +15191,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2173,
+    "id": 2174,
     "name": "Hair Oil · 500 ml",
     "baseName": "Hair Oil",
     "ml": "",
@@ -15191,7 +15201,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2174,
+    "id": 2175,
     "name": "Hair Oil · 1 L",
     "baseName": "Hair Oil",
     "ml": "",
@@ -15201,17 +15211,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2175,
-    "name": "Hair Oil · 1 piece",
-    "baseName": "Hair Oil",
+    "id": 2176,
+    "name": "Hair Serum · 50 ml",
+    "baseName": "Hair Serum",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
+    "packSize": "50 ml",
     "brand": ""
   },
   {
-    "id": 2176,
+    "id": 2177,
     "name": "Hair Serum · 100 ml",
     "baseName": "Hair Serum",
     "ml": "",
@@ -15221,7 +15231,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2177,
+    "id": 2178,
     "name": "Hair Serum · 200 ml",
     "baseName": "Hair Serum",
     "ml": "",
@@ -15231,7 +15241,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2178,
+    "id": 2179,
     "name": "Hair Serum · 500 ml",
     "baseName": "Hair Serum",
     "ml": "",
@@ -15241,7 +15251,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2179,
+    "id": 2180,
     "name": "Hair Serum · 1 L",
     "baseName": "Hair Serum",
     "ml": "",
@@ -15251,17 +15261,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2180,
-    "name": "Hair Serum · 1 piece",
-    "baseName": "Hair Serum",
+    "id": 2181,
+    "name": "Hair Gel · 50 ml",
+    "baseName": "Hair Gel",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
+    "packSize": "50 ml",
     "brand": ""
   },
   {
-    "id": 2181,
+    "id": 2182,
     "name": "Hair Gel · 100 ml",
     "baseName": "Hair Gel",
     "ml": "",
@@ -15271,7 +15281,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2182,
+    "id": 2183,
     "name": "Hair Gel · 200 ml",
     "baseName": "Hair Gel",
     "ml": "",
@@ -15281,7 +15291,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2183,
+    "id": 2184,
     "name": "Hair Gel · 500 ml",
     "baseName": "Hair Gel",
     "ml": "",
@@ -15291,7 +15301,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2184,
+    "id": 2185,
     "name": "Hair Gel · 1 L",
     "baseName": "Hair Gel",
     "ml": "",
@@ -15301,17 +15311,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2185,
-    "name": "Hair Gel · 1 piece",
-    "baseName": "Hair Gel",
+    "id": 2186,
+    "name": "Toothpaste · 50 g",
+    "baseName": "Toothpaste",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
+    "packSize": "50 g",
     "brand": ""
   },
   {
-    "id": 2186,
+    "id": 2187,
     "name": "Toothpaste · 100 g",
     "baseName": "Toothpaste",
     "ml": "",
@@ -15321,7 +15331,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2187,
+    "id": 2188,
     "name": "Toothpaste · 200 g",
     "baseName": "Toothpaste",
     "ml": "",
@@ -15331,23 +15341,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2188,
+    "id": 2189,
     "name": "Toothpaste · 500 g",
     "baseName": "Toothpaste",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": ""
-  },
-  {
-    "id": 2189,
-    "name": "Toothpaste · 1 kg",
-    "baseName": "Toothpaste",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": ""
   },
   {
@@ -15362,6 +15362,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2191,
+    "name": "Herbal Toothpaste · 50 g",
+    "baseName": "Herbal Toothpaste",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 g",
+    "brand": ""
+  },
+  {
+    "id": 2192,
     "name": "Herbal Toothpaste · 100 g",
     "baseName": "Herbal Toothpaste",
     "ml": "",
@@ -15371,7 +15381,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2192,
+    "id": 2193,
     "name": "Herbal Toothpaste · 200 g",
     "baseName": "Herbal Toothpaste",
     "ml": "",
@@ -15381,23 +15391,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2193,
+    "id": 2194,
     "name": "Herbal Toothpaste · 500 g",
     "baseName": "Herbal Toothpaste",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": ""
-  },
-  {
-    "id": 2194,
-    "name": "Herbal Toothpaste · 1 kg",
-    "baseName": "Herbal Toothpaste",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": ""
   },
   {
@@ -15512,6 +15512,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2206,
+    "name": "Mouthwash · 50 ml",
+    "baseName": "Mouthwash",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 ml",
+    "brand": ""
+  },
+  {
+    "id": 2207,
     "name": "Mouthwash · 100 ml",
     "baseName": "Mouthwash",
     "ml": "",
@@ -15521,7 +15531,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2207,
+    "id": 2208,
     "name": "Mouthwash · 200 ml",
     "baseName": "Mouthwash",
     "ml": "",
@@ -15531,7 +15541,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2208,
+    "id": 2209,
     "name": "Mouthwash · 500 ml",
     "baseName": "Mouthwash",
     "ml": "",
@@ -15541,23 +15551,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2209,
+    "id": 2210,
     "name": "Mouthwash · 1 L",
     "baseName": "Mouthwash",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "1 L",
-    "brand": ""
-  },
-  {
-    "id": 2210,
-    "name": "Mouthwash · 1 piece",
-    "baseName": "Mouthwash",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
     "brand": ""
   },
   {
@@ -15612,6 +15612,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2216,
+    "name": "Face Wash · 50 ml",
+    "baseName": "Face Wash",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 ml",
+    "brand": ""
+  },
+  {
+    "id": 2217,
     "name": "Face Wash · 100 ml",
     "baseName": "Face Wash",
     "ml": "",
@@ -15621,7 +15631,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2217,
+    "id": 2218,
     "name": "Face Wash · 200 ml",
     "baseName": "Face Wash",
     "ml": "",
@@ -15631,7 +15641,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2218,
+    "id": 2219,
     "name": "Face Wash · 500 ml",
     "baseName": "Face Wash",
     "ml": "",
@@ -15641,7 +15651,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2219,
+    "id": 2220,
     "name": "Face Wash · 1 L",
     "baseName": "Face Wash",
     "ml": "",
@@ -15651,17 +15661,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2220,
-    "name": "Face Wash · 1 piece",
-    "baseName": "Face Wash",
+    "id": 2221,
+    "name": "Face Cream · 50 g",
+    "baseName": "Face Cream",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
+    "packSize": "50 g",
     "brand": ""
   },
   {
-    "id": 2221,
+    "id": 2222,
     "name": "Face Cream · 100 g",
     "baseName": "Face Cream",
     "ml": "",
@@ -15671,7 +15681,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2222,
+    "id": 2223,
     "name": "Face Cream · 200 g",
     "baseName": "Face Cream",
     "ml": "",
@@ -15681,23 +15691,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2223,
+    "id": 2224,
     "name": "Face Cream · 500 g",
     "baseName": "Face Cream",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": ""
-  },
-  {
-    "id": 2224,
-    "name": "Face Cream · 1 kg",
-    "baseName": "Face Cream",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": ""
   },
   {
@@ -15712,6 +15712,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2226,
+    "name": "Moisturizer · 50 g",
+    "baseName": "Moisturizer",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 g",
+    "brand": ""
+  },
+  {
+    "id": 2227,
     "name": "Moisturizer · 100 g",
     "baseName": "Moisturizer",
     "ml": "",
@@ -15721,7 +15731,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2227,
+    "id": 2228,
     "name": "Moisturizer · 200 g",
     "baseName": "Moisturizer",
     "ml": "",
@@ -15731,23 +15741,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2228,
+    "id": 2229,
     "name": "Moisturizer · 500 g",
     "baseName": "Moisturizer",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": ""
-  },
-  {
-    "id": 2229,
-    "name": "Moisturizer · 1 kg",
-    "baseName": "Moisturizer",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": ""
   },
   {
@@ -15762,6 +15762,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2231,
+    "name": "Body Lotion · 50 ml",
+    "baseName": "Body Lotion",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 ml",
+    "brand": ""
+  },
+  {
+    "id": 2232,
     "name": "Body Lotion · 100 ml",
     "baseName": "Body Lotion",
     "ml": "",
@@ -15771,7 +15781,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2232,
+    "id": 2233,
     "name": "Body Lotion · 200 ml",
     "baseName": "Body Lotion",
     "ml": "",
@@ -15781,7 +15791,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2233,
+    "id": 2234,
     "name": "Body Lotion · 500 ml",
     "baseName": "Body Lotion",
     "ml": "",
@@ -15791,7 +15801,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2234,
+    "id": 2235,
     "name": "Body Lotion · 1 L",
     "baseName": "Body Lotion",
     "ml": "",
@@ -15801,17 +15811,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2235,
-    "name": "Body Lotion · 1 piece",
-    "baseName": "Body Lotion",
+    "id": 2236,
+    "name": "Sunscreen · 50 g",
+    "baseName": "Sunscreen",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
+    "packSize": "50 g",
     "brand": ""
   },
   {
-    "id": 2236,
+    "id": 2237,
     "name": "Sunscreen · 100 g",
     "baseName": "Sunscreen",
     "ml": "",
@@ -15821,7 +15831,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2237,
+    "id": 2238,
     "name": "Sunscreen · 200 g",
     "baseName": "Sunscreen",
     "ml": "",
@@ -15831,23 +15841,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2238,
+    "id": 2239,
     "name": "Sunscreen · 500 g",
     "baseName": "Sunscreen",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": ""
-  },
-  {
-    "id": 2239,
-    "name": "Sunscreen · 1 kg",
-    "baseName": "Sunscreen",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": ""
   },
   {
@@ -15862,6 +15862,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2241,
+    "name": "Lip Balm · 50 g",
+    "baseName": "Lip Balm",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 g",
+    "brand": ""
+  },
+  {
+    "id": 2242,
     "name": "Lip Balm · 100 g",
     "baseName": "Lip Balm",
     "ml": "",
@@ -15871,7 +15881,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2242,
+    "id": 2243,
     "name": "Lip Balm · 200 g",
     "baseName": "Lip Balm",
     "ml": "",
@@ -15881,23 +15891,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2243,
+    "id": 2244,
     "name": "Lip Balm · 500 g",
     "baseName": "Lip Balm",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": ""
-  },
-  {
-    "id": 2244,
-    "name": "Lip Balm · 1 kg",
-    "baseName": "Lip Balm",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": ""
   },
   {
@@ -15912,6 +15912,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2246,
+    "name": "Talcum Powder · 50 g",
+    "baseName": "Talcum Powder",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 g",
+    "brand": ""
+  },
+  {
+    "id": 2247,
     "name": "Talcum Powder · 100 g",
     "baseName": "Talcum Powder",
     "ml": "",
@@ -15921,7 +15931,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2247,
+    "id": 2248,
     "name": "Talcum Powder · 200 g",
     "baseName": "Talcum Powder",
     "ml": "",
@@ -15931,23 +15941,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2248,
+    "id": 2249,
     "name": "Talcum Powder · 500 g",
     "baseName": "Talcum Powder",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": ""
-  },
-  {
-    "id": 2249,
-    "name": "Talcum Powder · 1 kg",
-    "baseName": "Talcum Powder",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": ""
   },
   {
@@ -15962,6 +15962,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2251,
+    "name": "Deodorant · 50 ml",
+    "baseName": "Deodorant",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 ml",
+    "brand": ""
+  },
+  {
+    "id": 2252,
     "name": "Deodorant · 100 ml",
     "baseName": "Deodorant",
     "ml": "",
@@ -15971,7 +15981,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2252,
+    "id": 2253,
     "name": "Deodorant · 200 ml",
     "baseName": "Deodorant",
     "ml": "",
@@ -15981,7 +15991,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2253,
+    "id": 2254,
     "name": "Deodorant · 500 ml",
     "baseName": "Deodorant",
     "ml": "",
@@ -15991,7 +16001,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2254,
+    "id": 2255,
     "name": "Deodorant · 1 L",
     "baseName": "Deodorant",
     "ml": "",
@@ -16001,17 +16011,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2255,
-    "name": "Deodorant · 1 piece",
-    "baseName": "Deodorant",
+    "id": 2256,
+    "name": "Body Spray · 50 ml",
+    "baseName": "Body Spray",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
+    "packSize": "50 ml",
     "brand": ""
   },
   {
-    "id": 2256,
+    "id": 2257,
     "name": "Body Spray · 100 ml",
     "baseName": "Body Spray",
     "ml": "",
@@ -16021,7 +16031,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2257,
+    "id": 2258,
     "name": "Body Spray · 200 ml",
     "baseName": "Body Spray",
     "ml": "",
@@ -16031,7 +16041,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2258,
+    "id": 2259,
     "name": "Body Spray · 500 ml",
     "baseName": "Body Spray",
     "ml": "",
@@ -16041,7 +16051,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2259,
+    "id": 2260,
     "name": "Body Spray · 1 L",
     "baseName": "Body Spray",
     "ml": "",
@@ -16051,17 +16061,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2260,
-    "name": "Body Spray · 1 piece",
-    "baseName": "Body Spray",
+    "id": 2261,
+    "name": "Perfume · 50 ml",
+    "baseName": "Perfume",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
+    "packSize": "50 ml",
     "brand": ""
   },
   {
-    "id": 2261,
+    "id": 2262,
     "name": "Perfume · 100 ml",
     "baseName": "Perfume",
     "ml": "",
@@ -16071,7 +16081,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2262,
+    "id": 2263,
     "name": "Perfume · 200 ml",
     "baseName": "Perfume",
     "ml": "",
@@ -16081,7 +16091,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2263,
+    "id": 2264,
     "name": "Perfume · 500 ml",
     "baseName": "Perfume",
     "ml": "",
@@ -16091,7 +16101,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2264,
+    "id": 2265,
     "name": "Perfume · 1 L",
     "baseName": "Perfume",
     "ml": "",
@@ -16101,17 +16111,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2265,
-    "name": "Perfume · 1 piece",
-    "baseName": "Perfume",
+    "id": 2266,
+    "name": "Shaving Cream · 50 g",
+    "baseName": "Shaving Cream",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
+    "packSize": "50 g",
     "brand": ""
   },
   {
-    "id": 2266,
+    "id": 2267,
     "name": "Shaving Cream · 100 g",
     "baseName": "Shaving Cream",
     "ml": "",
@@ -16121,7 +16131,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2267,
+    "id": 2268,
     "name": "Shaving Cream · 200 g",
     "baseName": "Shaving Cream",
     "ml": "",
@@ -16131,23 +16141,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2268,
+    "id": 2269,
     "name": "Shaving Cream · 500 g",
     "baseName": "Shaving Cream",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": ""
-  },
-  {
-    "id": 2269,
-    "name": "Shaving Cream · 1 kg",
-    "baseName": "Shaving Cream",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": ""
   },
   {
@@ -16212,6 +16212,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2276,
+    "name": "Aftershave Lotion · 50 ml",
+    "baseName": "Aftershave Lotion",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 ml",
+    "brand": ""
+  },
+  {
+    "id": 2277,
     "name": "Aftershave Lotion · 100 ml",
     "baseName": "Aftershave Lotion",
     "ml": "",
@@ -16221,7 +16231,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2277,
+    "id": 2278,
     "name": "Aftershave Lotion · 200 ml",
     "baseName": "Aftershave Lotion",
     "ml": "",
@@ -16231,7 +16241,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2278,
+    "id": 2279,
     "name": "Aftershave Lotion · 500 ml",
     "baseName": "Aftershave Lotion",
     "ml": "",
@@ -16241,23 +16251,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2279,
+    "id": 2280,
     "name": "Aftershave Lotion · 1 L",
     "baseName": "Aftershave Lotion",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "1 L",
-    "brand": ""
-  },
-  {
-    "id": 2280,
-    "name": "Aftershave Lotion · 1 piece",
-    "baseName": "Aftershave Lotion",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
     "brand": ""
   },
   {
@@ -16462,6 +16462,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2301,
+    "name": "Menstrual Hygiene Wash · 50 g",
+    "baseName": "Menstrual Hygiene Wash",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 g",
+    "brand": ""
+  },
+  {
+    "id": 2302,
     "name": "Menstrual Hygiene Wash · 100 g",
     "baseName": "Menstrual Hygiene Wash",
     "ml": "",
@@ -16471,7 +16481,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2302,
+    "id": 2303,
     "name": "Menstrual Hygiene Wash · 200 g",
     "baseName": "Menstrual Hygiene Wash",
     "ml": "",
@@ -16481,23 +16491,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2303,
+    "id": 2304,
     "name": "Menstrual Hygiene Wash · 500 g",
     "baseName": "Menstrual Hygiene Wash",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": ""
-  },
-  {
-    "id": 2304,
-    "name": "Menstrual Hygiene Wash · 1 kg",
-    "baseName": "Menstrual Hygiene Wash",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": ""
   },
   {
@@ -16762,6 +16762,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2331,
+    "name": "Foot Cream · 50 g",
+    "baseName": "Foot Cream",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 g",
+    "brand": ""
+  },
+  {
+    "id": 2332,
     "name": "Foot Cream · 100 g",
     "baseName": "Foot Cream",
     "ml": "",
@@ -16771,7 +16781,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2332,
+    "id": 2333,
     "name": "Foot Cream · 200 g",
     "baseName": "Foot Cream",
     "ml": "",
@@ -16781,23 +16791,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2333,
+    "id": 2334,
     "name": "Foot Cream · 500 g",
     "baseName": "Foot Cream",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": ""
-  },
-  {
-    "id": 2334,
-    "name": "Foot Cream · 1 kg",
-    "baseName": "Foot Cream",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": ""
   },
   {
@@ -16812,6 +16812,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2336,
+    "name": "Petroleum Jelly · 50 g",
+    "baseName": "Petroleum Jelly",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 g",
+    "brand": ""
+  },
+  {
+    "id": 2337,
     "name": "Petroleum Jelly · 100 g",
     "baseName": "Petroleum Jelly",
     "ml": "",
@@ -16821,7 +16831,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2337,
+    "id": 2338,
     "name": "Petroleum Jelly · 200 g",
     "baseName": "Petroleum Jelly",
     "ml": "",
@@ -16831,23 +16841,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2338,
+    "id": 2339,
     "name": "Petroleum Jelly · 500 g",
     "baseName": "Petroleum Jelly",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": ""
-  },
-  {
-    "id": 2339,
-    "name": "Petroleum Jelly · 1 kg",
-    "baseName": "Petroleum Jelly",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": ""
   },
   {
@@ -16862,6 +16862,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2341,
+    "name": "Baby Powder · 50 g",
+    "baseName": "Baby Powder",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 g",
+    "brand": ""
+  },
+  {
+    "id": 2342,
     "name": "Baby Powder · 100 g",
     "baseName": "Baby Powder",
     "ml": "",
@@ -16871,7 +16881,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2342,
+    "id": 2343,
     "name": "Baby Powder · 200 g",
     "baseName": "Baby Powder",
     "ml": "",
@@ -16881,23 +16891,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2343,
+    "id": 2344,
     "name": "Baby Powder · 500 g",
     "baseName": "Baby Powder",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": ""
-  },
-  {
-    "id": 2344,
-    "name": "Baby Powder · 1 kg",
-    "baseName": "Baby Powder",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": ""
   },
   {
@@ -16912,6 +16912,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2346,
+    "name": "Makeup Remover · 50 ml",
+    "baseName": "Makeup Remover",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 ml",
+    "brand": ""
+  },
+  {
+    "id": 2347,
     "name": "Makeup Remover · 100 ml",
     "baseName": "Makeup Remover",
     "ml": "",
@@ -16921,7 +16931,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2347,
+    "id": 2348,
     "name": "Makeup Remover · 200 ml",
     "baseName": "Makeup Remover",
     "ml": "",
@@ -16931,7 +16941,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2348,
+    "id": 2349,
     "name": "Makeup Remover · 500 ml",
     "baseName": "Makeup Remover",
     "ml": "",
@@ -16941,7 +16951,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2349,
+    "id": 2350,
     "name": "Makeup Remover · 1 L",
     "baseName": "Makeup Remover",
     "ml": "",
@@ -16951,17 +16961,17 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2350,
-    "name": "Makeup Remover · 1 piece",
-    "baseName": "Makeup Remover",
+    "id": 2351,
+    "name": "Hand Cream · 50 g",
+    "baseName": "Hand Cream",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
+    "packSize": "50 g",
     "brand": ""
   },
   {
-    "id": 2351,
+    "id": 2352,
     "name": "Hand Cream · 100 g",
     "baseName": "Hand Cream",
     "ml": "",
@@ -16971,7 +16981,7 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2352,
+    "id": 2353,
     "name": "Hand Cream · 200 g",
     "baseName": "Hand Cream",
     "ml": "",
@@ -16981,23 +16991,13 @@ window.RF983_CATALOGUE = [
     "brand": ""
   },
   {
-    "id": 2353,
+    "id": 2354,
     "name": "Hand Cream · 500 g",
     "baseName": "Hand Cream",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": ""
-  },
-  {
-    "id": 2354,
-    "name": "Hand Cream · 1 kg",
-    "baseName": "Hand Cream",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": ""
   },
   {
@@ -23312,6 +23312,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2986,
+    "name": "Dove Bathing Soap · 50 g",
+    "baseName": "Dove Bathing Soap",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 g",
+    "brand": "Dove"
+  },
+  {
+    "id": 2987,
     "name": "Dove Bathing Soap · 100 g",
     "baseName": "Dove Bathing Soap",
     "ml": "",
@@ -23321,7 +23331,7 @@ window.RF983_CATALOGUE = [
     "brand": "Dove"
   },
   {
-    "id": 2987,
+    "id": 2988,
     "name": "Dove Bathing Soap · 200 g",
     "baseName": "Dove Bathing Soap",
     "ml": "",
@@ -23331,23 +23341,13 @@ window.RF983_CATALOGUE = [
     "brand": "Dove"
   },
   {
-    "id": 2988,
+    "id": 2989,
     "name": "Dove Bathing Soap · 500 g",
     "baseName": "Dove Bathing Soap",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": "Dove"
-  },
-  {
-    "id": 2989,
-    "name": "Dove Bathing Soap · 1 kg",
-    "baseName": "Dove Bathing Soap",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": "Dove"
   },
   {
@@ -23362,6 +23362,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2991,
+    "name": "Lux Bathing Soap · 50 g",
+    "baseName": "Lux Bathing Soap",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 g",
+    "brand": "Lux"
+  },
+  {
+    "id": 2992,
     "name": "Lux Bathing Soap · 100 g",
     "baseName": "Lux Bathing Soap",
     "ml": "",
@@ -23371,7 +23381,7 @@ window.RF983_CATALOGUE = [
     "brand": "Lux"
   },
   {
-    "id": 2992,
+    "id": 2993,
     "name": "Lux Bathing Soap · 200 g",
     "baseName": "Lux Bathing Soap",
     "ml": "",
@@ -23381,23 +23391,13 @@ window.RF983_CATALOGUE = [
     "brand": "Lux"
   },
   {
-    "id": 2993,
+    "id": 2994,
     "name": "Lux Bathing Soap · 500 g",
     "baseName": "Lux Bathing Soap",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": "Lux"
-  },
-  {
-    "id": 2994,
-    "name": "Lux Bathing Soap · 1 kg",
-    "baseName": "Lux Bathing Soap",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": "Lux"
   },
   {
@@ -23412,6 +23412,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 2996,
+    "name": "Lifebuoy Bathing Soap · 50 g",
+    "baseName": "Lifebuoy Bathing Soap",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 g",
+    "brand": "Lifebuoy"
+  },
+  {
+    "id": 2997,
     "name": "Lifebuoy Bathing Soap · 100 g",
     "baseName": "Lifebuoy Bathing Soap",
     "ml": "",
@@ -23421,7 +23431,7 @@ window.RF983_CATALOGUE = [
     "brand": "Lifebuoy"
   },
   {
-    "id": 2997,
+    "id": 2998,
     "name": "Lifebuoy Bathing Soap · 200 g",
     "baseName": "Lifebuoy Bathing Soap",
     "ml": "",
@@ -23431,23 +23441,13 @@ window.RF983_CATALOGUE = [
     "brand": "Lifebuoy"
   },
   {
-    "id": 2998,
+    "id": 2999,
     "name": "Lifebuoy Bathing Soap · 500 g",
     "baseName": "Lifebuoy Bathing Soap",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": "Lifebuoy"
-  },
-  {
-    "id": 2999,
-    "name": "Lifebuoy Bathing Soap · 1 kg",
-    "baseName": "Lifebuoy Bathing Soap",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": "Lifebuoy"
   },
   {
@@ -23462,6 +23462,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3001,
+    "name": "Dettol Bathing Soap · 50 g",
+    "baseName": "Dettol Bathing Soap",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 g",
+    "brand": "Dettol"
+  },
+  {
+    "id": 3002,
     "name": "Dettol Bathing Soap · 100 g",
     "baseName": "Dettol Bathing Soap",
     "ml": "",
@@ -23471,7 +23481,7 @@ window.RF983_CATALOGUE = [
     "brand": "Dettol"
   },
   {
-    "id": 3002,
+    "id": 3003,
     "name": "Dettol Bathing Soap · 200 g",
     "baseName": "Dettol Bathing Soap",
     "ml": "",
@@ -23481,23 +23491,13 @@ window.RF983_CATALOGUE = [
     "brand": "Dettol"
   },
   {
-    "id": 3003,
+    "id": 3004,
     "name": "Dettol Bathing Soap · 500 g",
     "baseName": "Dettol Bathing Soap",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": "Dettol"
-  },
-  {
-    "id": 3004,
-    "name": "Dettol Bathing Soap · 1 kg",
-    "baseName": "Dettol Bathing Soap",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": "Dettol"
   },
   {
@@ -23512,6 +23512,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3006,
+    "name": "Pears Bathing Soap · 50 g",
+    "baseName": "Pears Bathing Soap",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 g",
+    "brand": "Pears"
+  },
+  {
+    "id": 3007,
     "name": "Pears Bathing Soap · 100 g",
     "baseName": "Pears Bathing Soap",
     "ml": "",
@@ -23521,7 +23531,7 @@ window.RF983_CATALOGUE = [
     "brand": "Pears"
   },
   {
-    "id": 3007,
+    "id": 3008,
     "name": "Pears Bathing Soap · 200 g",
     "baseName": "Pears Bathing Soap",
     "ml": "",
@@ -23531,23 +23541,13 @@ window.RF983_CATALOGUE = [
     "brand": "Pears"
   },
   {
-    "id": 3008,
+    "id": 3009,
     "name": "Pears Bathing Soap · 500 g",
     "baseName": "Pears Bathing Soap",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": "Pears"
-  },
-  {
-    "id": 3009,
-    "name": "Pears Bathing Soap · 1 kg",
-    "baseName": "Pears Bathing Soap",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": "Pears"
   },
   {
@@ -23562,6 +23562,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3011,
+    "name": "Clinic Plus Shampoo · 50 ml",
+    "baseName": "Clinic Plus Shampoo",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 ml",
+    "brand": "Clinic Plus"
+  },
+  {
+    "id": 3012,
     "name": "Clinic Plus Shampoo · 100 ml",
     "baseName": "Clinic Plus Shampoo",
     "ml": "",
@@ -23571,7 +23581,7 @@ window.RF983_CATALOGUE = [
     "brand": "Clinic Plus"
   },
   {
-    "id": 3012,
+    "id": 3013,
     "name": "Clinic Plus Shampoo · 200 ml",
     "baseName": "Clinic Plus Shampoo",
     "ml": "",
@@ -23581,7 +23591,7 @@ window.RF983_CATALOGUE = [
     "brand": "Clinic Plus"
   },
   {
-    "id": 3013,
+    "id": 3014,
     "name": "Clinic Plus Shampoo · 500 ml",
     "baseName": "Clinic Plus Shampoo",
     "ml": "",
@@ -23591,7 +23601,7 @@ window.RF983_CATALOGUE = [
     "brand": "Clinic Plus"
   },
   {
-    "id": 3014,
+    "id": 3015,
     "name": "Clinic Plus Shampoo · 1 L",
     "baseName": "Clinic Plus Shampoo",
     "ml": "",
@@ -23601,17 +23611,17 @@ window.RF983_CATALOGUE = [
     "brand": "Clinic Plus"
   },
   {
-    "id": 3015,
-    "name": "Clinic Plus Shampoo · 1 piece",
-    "baseName": "Clinic Plus Shampoo",
+    "id": 3016,
+    "name": "Head & Shoulders Shampoo · 50 ml",
+    "baseName": "Head & Shoulders Shampoo",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
-    "brand": "Clinic Plus"
+    "packSize": "50 ml",
+    "brand": "Head & Shoulders"
   },
   {
-    "id": 3016,
+    "id": 3017,
     "name": "Head & Shoulders Shampoo · 100 ml",
     "baseName": "Head & Shoulders Shampoo",
     "ml": "",
@@ -23621,7 +23631,7 @@ window.RF983_CATALOGUE = [
     "brand": "Head & Shoulders"
   },
   {
-    "id": 3017,
+    "id": 3018,
     "name": "Head & Shoulders Shampoo · 200 ml",
     "baseName": "Head & Shoulders Shampoo",
     "ml": "",
@@ -23631,7 +23641,7 @@ window.RF983_CATALOGUE = [
     "brand": "Head & Shoulders"
   },
   {
-    "id": 3018,
+    "id": 3019,
     "name": "Head & Shoulders Shampoo · 500 ml",
     "baseName": "Head & Shoulders Shampoo",
     "ml": "",
@@ -23641,7 +23651,7 @@ window.RF983_CATALOGUE = [
     "brand": "Head & Shoulders"
   },
   {
-    "id": 3019,
+    "id": 3020,
     "name": "Head & Shoulders Shampoo · 1 L",
     "baseName": "Head & Shoulders Shampoo",
     "ml": "",
@@ -23651,17 +23661,17 @@ window.RF983_CATALOGUE = [
     "brand": "Head & Shoulders"
   },
   {
-    "id": 3020,
-    "name": "Head & Shoulders Shampoo · 1 piece",
-    "baseName": "Head & Shoulders Shampoo",
+    "id": 3021,
+    "name": "Sunsilk Shampoo · 50 ml",
+    "baseName": "Sunsilk Shampoo",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
-    "brand": "Head & Shoulders"
+    "packSize": "50 ml",
+    "brand": "Sunsilk"
   },
   {
-    "id": 3021,
+    "id": 3022,
     "name": "Sunsilk Shampoo · 100 ml",
     "baseName": "Sunsilk Shampoo",
     "ml": "",
@@ -23671,7 +23681,7 @@ window.RF983_CATALOGUE = [
     "brand": "Sunsilk"
   },
   {
-    "id": 3022,
+    "id": 3023,
     "name": "Sunsilk Shampoo · 200 ml",
     "baseName": "Sunsilk Shampoo",
     "ml": "",
@@ -23681,7 +23691,7 @@ window.RF983_CATALOGUE = [
     "brand": "Sunsilk"
   },
   {
-    "id": 3023,
+    "id": 3024,
     "name": "Sunsilk Shampoo · 500 ml",
     "baseName": "Sunsilk Shampoo",
     "ml": "",
@@ -23691,7 +23701,7 @@ window.RF983_CATALOGUE = [
     "brand": "Sunsilk"
   },
   {
-    "id": 3024,
+    "id": 3025,
     "name": "Sunsilk Shampoo · 1 L",
     "baseName": "Sunsilk Shampoo",
     "ml": "",
@@ -23701,17 +23711,17 @@ window.RF983_CATALOGUE = [
     "brand": "Sunsilk"
   },
   {
-    "id": 3025,
-    "name": "Sunsilk Shampoo · 1 piece",
-    "baseName": "Sunsilk Shampoo",
+    "id": 3026,
+    "name": "Colgate Strong Teeth Toothpaste · 50 g",
+    "baseName": "Colgate Strong Teeth Toothpaste",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
-    "brand": "Sunsilk"
+    "packSize": "50 g",
+    "brand": "Colgate"
   },
   {
-    "id": 3026,
+    "id": 3027,
     "name": "Colgate Strong Teeth Toothpaste · 100 g",
     "baseName": "Colgate Strong Teeth Toothpaste",
     "ml": "",
@@ -23721,7 +23731,7 @@ window.RF983_CATALOGUE = [
     "brand": "Colgate"
   },
   {
-    "id": 3027,
+    "id": 3028,
     "name": "Colgate Strong Teeth Toothpaste · 200 g",
     "baseName": "Colgate Strong Teeth Toothpaste",
     "ml": "",
@@ -23731,23 +23741,13 @@ window.RF983_CATALOGUE = [
     "brand": "Colgate"
   },
   {
-    "id": 3028,
+    "id": 3029,
     "name": "Colgate Strong Teeth Toothpaste · 500 g",
     "baseName": "Colgate Strong Teeth Toothpaste",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": "Colgate"
-  },
-  {
-    "id": 3029,
-    "name": "Colgate Strong Teeth Toothpaste · 1 kg",
-    "baseName": "Colgate Strong Teeth Toothpaste",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": "Colgate"
   },
   {
@@ -23762,6 +23762,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3031,
+    "name": "Pepsodent Germicheck Toothpaste · 50 g",
+    "baseName": "Pepsodent Germicheck Toothpaste",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 g",
+    "brand": "Pepsodent"
+  },
+  {
+    "id": 3032,
     "name": "Pepsodent Germicheck Toothpaste · 100 g",
     "baseName": "Pepsodent Germicheck Toothpaste",
     "ml": "",
@@ -23771,7 +23781,7 @@ window.RF983_CATALOGUE = [
     "brand": "Pepsodent"
   },
   {
-    "id": 3032,
+    "id": 3033,
     "name": "Pepsodent Germicheck Toothpaste · 200 g",
     "baseName": "Pepsodent Germicheck Toothpaste",
     "ml": "",
@@ -23781,23 +23791,13 @@ window.RF983_CATALOGUE = [
     "brand": "Pepsodent"
   },
   {
-    "id": 3033,
+    "id": 3034,
     "name": "Pepsodent Germicheck Toothpaste · 500 g",
     "baseName": "Pepsodent Germicheck Toothpaste",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "500 g",
-    "brand": "Pepsodent"
-  },
-  {
-    "id": 3034,
-    "name": "Pepsodent Germicheck Toothpaste · 1 kg",
-    "baseName": "Pepsodent Germicheck Toothpaste",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 kg",
     "brand": "Pepsodent"
   },
   {
@@ -23812,6 +23812,16 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3036,
+    "name": "Nivea Body Lotion · 50 ml",
+    "baseName": "Nivea Body Lotion",
+    "ml": "",
+    "category": "Personal Care & Beauty",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
+    "packSize": "50 ml",
+    "brand": "Nivea"
+  },
+  {
+    "id": 3037,
     "name": "Nivea Body Lotion · 100 ml",
     "baseName": "Nivea Body Lotion",
     "ml": "",
@@ -23821,7 +23831,7 @@ window.RF983_CATALOGUE = [
     "brand": "Nivea"
   },
   {
-    "id": 3037,
+    "id": 3038,
     "name": "Nivea Body Lotion · 200 ml",
     "baseName": "Nivea Body Lotion",
     "ml": "",
@@ -23831,7 +23841,7 @@ window.RF983_CATALOGUE = [
     "brand": "Nivea"
   },
   {
-    "id": 3038,
+    "id": 3039,
     "name": "Nivea Body Lotion · 500 ml",
     "baseName": "Nivea Body Lotion",
     "ml": "",
@@ -23841,7 +23851,7 @@ window.RF983_CATALOGUE = [
     "brand": "Nivea"
   },
   {
-    "id": 3039,
+    "id": 3040,
     "name": "Nivea Body Lotion · 1 L",
     "baseName": "Nivea Body Lotion",
     "ml": "",
@@ -23851,17 +23861,17 @@ window.RF983_CATALOGUE = [
     "brand": "Nivea"
   },
   {
-    "id": 3040,
-    "name": "Nivea Body Lotion · 1 piece",
-    "baseName": "Nivea Body Lotion",
+    "id": 3041,
+    "name": "Vaseline Body Lotion · 50 ml",
+    "baseName": "Vaseline Body Lotion",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
-    "brand": "Nivea"
+    "packSize": "50 ml",
+    "brand": "Vaseline"
   },
   {
-    "id": 3041,
+    "id": 3042,
     "name": "Vaseline Body Lotion · 100 ml",
     "baseName": "Vaseline Body Lotion",
     "ml": "",
@@ -23871,7 +23881,7 @@ window.RF983_CATALOGUE = [
     "brand": "Vaseline"
   },
   {
-    "id": 3042,
+    "id": 3043,
     "name": "Vaseline Body Lotion · 200 ml",
     "baseName": "Vaseline Body Lotion",
     "ml": "",
@@ -23881,7 +23891,7 @@ window.RF983_CATALOGUE = [
     "brand": "Vaseline"
   },
   {
-    "id": 3043,
+    "id": 3044,
     "name": "Vaseline Body Lotion · 500 ml",
     "baseName": "Vaseline Body Lotion",
     "ml": "",
@@ -23891,7 +23901,7 @@ window.RF983_CATALOGUE = [
     "brand": "Vaseline"
   },
   {
-    "id": 3044,
+    "id": 3045,
     "name": "Vaseline Body Lotion · 1 L",
     "baseName": "Vaseline Body Lotion",
     "ml": "",
@@ -23901,17 +23911,17 @@ window.RF983_CATALOGUE = [
     "brand": "Vaseline"
   },
   {
-    "id": 3045,
-    "name": "Vaseline Body Lotion · 1 piece",
-    "baseName": "Vaseline Body Lotion",
+    "id": 3046,
+    "name": "Himalaya Face Wash · 50 ml",
+    "baseName": "Himalaya Face Wash",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
-    "brand": "Vaseline"
+    "packSize": "50 ml",
+    "brand": "Himalaya"
   },
   {
-    "id": 3046,
+    "id": 3047,
     "name": "Himalaya Face Wash · 100 ml",
     "baseName": "Himalaya Face Wash",
     "ml": "",
@@ -23921,7 +23931,7 @@ window.RF983_CATALOGUE = [
     "brand": "Himalaya"
   },
   {
-    "id": 3047,
+    "id": 3048,
     "name": "Himalaya Face Wash · 200 ml",
     "baseName": "Himalaya Face Wash",
     "ml": "",
@@ -23931,7 +23941,7 @@ window.RF983_CATALOGUE = [
     "brand": "Himalaya"
   },
   {
-    "id": 3048,
+    "id": 3049,
     "name": "Himalaya Face Wash · 500 ml",
     "baseName": "Himalaya Face Wash",
     "ml": "",
@@ -23941,7 +23951,7 @@ window.RF983_CATALOGUE = [
     "brand": "Himalaya"
   },
   {
-    "id": 3049,
+    "id": 3050,
     "name": "Himalaya Face Wash · 1 L",
     "baseName": "Himalaya Face Wash",
     "ml": "",
@@ -23951,17 +23961,17 @@ window.RF983_CATALOGUE = [
     "brand": "Himalaya"
   },
   {
-    "id": 3050,
-    "name": "Himalaya Face Wash · 1 piece",
-    "baseName": "Himalaya Face Wash",
+    "id": 3051,
+    "name": "Garnier Face Wash · 50 ml",
+    "baseName": "Garnier Face Wash",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
-    "brand": "Himalaya"
+    "packSize": "50 ml",
+    "brand": "Garnier"
   },
   {
-    "id": 3051,
+    "id": 3052,
     "name": "Garnier Face Wash · 100 ml",
     "baseName": "Garnier Face Wash",
     "ml": "",
@@ -23971,7 +23981,7 @@ window.RF983_CATALOGUE = [
     "brand": "Garnier"
   },
   {
-    "id": 3052,
+    "id": 3053,
     "name": "Garnier Face Wash · 200 ml",
     "baseName": "Garnier Face Wash",
     "ml": "",
@@ -23981,7 +23991,7 @@ window.RF983_CATALOGUE = [
     "brand": "Garnier"
   },
   {
-    "id": 3053,
+    "id": 3054,
     "name": "Garnier Face Wash · 500 ml",
     "baseName": "Garnier Face Wash",
     "ml": "",
@@ -23991,23 +24001,13 @@ window.RF983_CATALOGUE = [
     "brand": "Garnier"
   },
   {
-    "id": 3054,
+    "id": 3055,
     "name": "Garnier Face Wash · 1 L",
     "baseName": "Garnier Face Wash",
     "ml": "",
     "category": "Personal Care & Beauty",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "packSize": "1 L",
-    "brand": "Garnier"
-  },
-  {
-    "id": 3055,
-    "name": "Garnier Face Wash · 1 piece",
-    "baseName": "Garnier Face Wash",
-    "ml": "",
-    "category": "Personal Care & Beauty",
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "1 piece",
     "brand": "Garnier"
   },
   {
