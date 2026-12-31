@@ -606,9 +606,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Raw Mango",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20Mango%20Fruit.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Mokkie",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Green_Mango_Fruit.jpg"
+    }
   },
   {
     "id": 208,
@@ -676,9 +681,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Celery",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Celery%20stacks.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Jeffery Martin",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Celery_stacks.jpg"
+    }
   },
   {
     "id": 238,
@@ -701,9 +711,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Red Cabbage",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20cabbage.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Rick Heath",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_cabbage.jpg"
+    }
   },
   {
     "id": 248,
@@ -771,9 +786,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Malabar Spinach",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Basella%20alba%2001.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Tanvir Rahat",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Basella_alba_01.jpg"
+    }
   },
   {
     "id": 273,
@@ -821,9 +841,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Parsley",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fresh%20Parsley%20leaves.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Halima Waziri",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fresh_Parsley_leaves.jpg"
+    }
   },
   {
     "id": 293,
@@ -831,9 +856,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Turnip",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Turnip.JPG?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Paul Fenwick",
+      "license": "CC BY-SA 3.0 / GFDL",
+      "source": "https://commons.wikimedia.org/wiki/File:Turnip.JPG"
+    }
   },
   {
     "id": 298,
@@ -1261,9 +1291,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Coconut",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Coconut.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Kulmalukko",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Coconut.jpg"
+    }
   },
   {
     "id": 443,
