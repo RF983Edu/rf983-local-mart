@@ -25101,7 +25101,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Cheese Slices",
     "ml": "മിൽമ ചീസ് സ്ലൈസുകൾ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://milma.com/storage/products/July2022/ZEpGqRrTJhfxBW52E86y.jpg",
     "packSize": "100 g",
     "brand": "Milma"
   },
@@ -25111,7 +25111,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Cheese Spread",
     "ml": "മിൽമ ചീസ് സ്പ്രെഡ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://milma.com/storage/products/July2022/EQEE0gk9yHYODgHaXk4n.jpg",
     "packSize": "100 g",
     "brand": "Milma"
   },
@@ -25261,7 +25261,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Sweet Lassi",
     "ml": "മിൽമ മധുര ലസ്സി",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://milma.com/storage/products/July2022/VFapuBn2CqQ5ROxTSPGK.jpg",
     "packSize": "170 ml",
     "brand": "Milma"
   },
@@ -25271,7 +25271,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Mango Lassi",
     "ml": "മിൽമ മാങ്ങ ലസ്സി",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://milma.com/storage/products/July2022/orL9wG7i9tho8Z2TvWa1.jpg",
     "packSize": "Pack size to confirm",
     "brand": "Milma"
   },
@@ -25281,7 +25281,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Alphonso Mango Yoghurt",
     "ml": "മിൽമ അൽഫോൻസോ മാങ്ങ തൈര്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://milma.com/storage/products/July2022/aMnIotru8hY92PbrqWuH.jpg",
     "packSize": "100 g",
     "brand": "Milma"
   },
@@ -25291,7 +25291,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Fresh Cream",
     "ml": "മിൽമ ഫ്രഷ് ക്രീം",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://milma.com/storage/products/July2022/a4SiADmSQah6XEARd1Ve.jpg",
     "packSize": "200 ml",
     "brand": "Milma"
   },
@@ -25321,7 +25321,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Milma Idli Dosa Batter",
     "ml": "മിൽമ ഇഡ്ഡലി ദോശ മാവ്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://milma.com/storage/products/July2022/5khbRL2pGL2EKkZnyiOp.jpg",
     "packSize": "Pack size to confirm",
     "brand": "Milma"
   },
