@@ -24856,16 +24856,6 @@ window.RF983_CATALOGUE = [
     "brand": "Milma"
   },
   {
-    "id": 3098,
-    "name": "Milma Prime Homogenized Toned Milk · 450 ml",
-    "baseName": "Milma Prime Homogenized Toned Milk",
-    "ml": "മിൽമ പ്രൈം ഹോമോജനൈസ്ഡ് ടോൺഡ് പാൽ",
-    "category": "Dairy & Eggs",
-    "image": "https://milma.com/storage/products/April2023/mj1Eoa0IC2SkuxgdI8Na.png",
-    "packSize": "450 ml",
-    "brand": "Milma"
-  },
-  {
     "id": 3099,
     "name": "Milma Choice Toned Milk · 500 ml",
     "baseName": "Milma Choice Toned Milk",
@@ -24877,16 +24867,6 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3100,
-    "name": "Milma Rich Milk · 500 ml",
-    "baseName": "Milma Rich Milk",
-    "ml": "മിൽമ റിച്ച് പാൽ",
-    "category": "Dairy & Eggs",
-    "image": "https://milma.com/storage/products/April2023/UPVCiMnoB3pDyWIqUkQC.png",
-    "packSize": "500 ml",
-    "brand": "Milma"
-  },
-  {
-    "id": 3101,
     "name": "Milma Rich Milk · 500 ml",
     "baseName": "Milma Rich Milk",
     "ml": "മിൽമ റിച്ച് പാൽ",
@@ -24917,8 +24897,8 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3104,
-    "name": "Milma Long-life Milk · 500 ml",
-    "baseName": "Milma Long-life Milk",
+    "name": "Milma Long Life Gold Milk · 500 ml",
+    "baseName": "Milma Long Life Gold Milk",
     "ml": "മിൽമ ലോംഗ് ലൈഫ് പാൽ",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/July2022/zo19o3oSSkw2CSRFjc4t.jpg",
@@ -25347,18 +25327,18 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3147,
-    "name": "Milma Jooy Flavoured Milk",
+    "name": "Milma Jooy Flavoured Milk · Assorted flavours",
     "baseName": "Milma Jooy Flavoured Milk",
     "ml": "മിൽമ ജൂയ് ഫ്ലേവേർഡ് മിൽക്ക്",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/August2023/Ytl05gnqwPEvDN5NTHL9.png",
-    "packSize": "Pack size to confirm",
+    "packSize": "Bottle · size to confirm",
     "brand": "Milma"
   },
   {
     "id": 3148,
-    "name": "Milma Plus Flavoured Milk - Orange · 200 ml",
-    "baseName": "Milma Plus Flavoured Milk - Orange",
+    "name": "Milma Plus Orange Flavoured Milk · 200 ml",
+    "baseName": "Milma Plus Orange Flavoured Milk",
     "ml": "മിൽമ പ്ലസ് ഓറഞ്ച് ഫ്ലേവേർഡ് മിൽക്ക്",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/July2022/585Nc6BuG8rrRj4JkQRS.jpg",
@@ -25367,8 +25347,8 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3149,
-    "name": "Milma Plus Flavoured Milk - Pineapple · 200 ml",
-    "baseName": "Milma Plus Flavoured Milk - Pineapple",
+    "name": "Milma Plus Pineapple Flavoured Milk · 200 ml",
+    "baseName": "Milma Plus Pineapple Flavoured Milk",
     "ml": "മിൽമ പ്ലസ് പൈനാപ്പിൾ ഫ്ലേവേർഡ് മിൽക്ക്",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/July2022/585Nc6BuG8rrRj4JkQRS.jpg",
@@ -25377,8 +25357,8 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3150,
-    "name": "Milma Plus Flavoured Milk - Chocolate · 200 ml",
-    "baseName": "Milma Plus Flavoured Milk - Chocolate",
+    "name": "Milma Plus Chocolate Flavoured Milk · 200 ml",
+    "baseName": "Milma Plus Chocolate Flavoured Milk",
     "ml": "മിൽമ പ്ലസ് ചോക്ലേറ്റ് ഫ്ലേവേർഡ് മിൽക്ക്",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/July2022/585Nc6BuG8rrRj4JkQRS.jpg",
@@ -25387,8 +25367,8 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3151,
-    "name": "Milma Plus Flavoured Milk - Cardamom · 200 ml",
-    "baseName": "Milma Plus Flavoured Milk - Cardamom",
+    "name": "Milma Plus Cardamom Flavoured Milk · 200 ml",
+    "baseName": "Milma Plus Cardamom Flavoured Milk",
     "ml": "മിൽമ പ്ലസ് ഏലക്ക ഫ്ലേവേർഡ് മിൽക്ക്",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/July2022/585Nc6BuG8rrRj4JkQRS.jpg",
@@ -25397,8 +25377,8 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3152,
-    "name": "Milma Plus Flavoured Milk - Strawberry · 200 ml",
-    "baseName": "Milma Plus Flavoured Milk - Strawberry",
+    "name": "Milma Plus Strawberry Flavoured Milk · 200 ml",
+    "baseName": "Milma Plus Strawberry Flavoured Milk",
     "ml": "മിൽമ പ്ലസ് സ്ട്രോബെറി ഫ്ലേവേർഡ് മിൽക്ക്",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/July2022/585Nc6BuG8rrRj4JkQRS.jpg",
@@ -25407,8 +25387,8 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3153,
-    "name": "Milma Plus Flavoured Milk - Mango · 200 ml",
-    "baseName": "Milma Plus Flavoured Milk - Mango",
+    "name": "Milma Plus Mango Flavoured Milk · 200 ml",
+    "baseName": "Milma Plus Mango Flavoured Milk",
     "ml": "മിൽമ പ്ലസ് മാങ്ങ ഫ്ലേവേർഡ് മിൽക്ക്",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/July2022/585Nc6BuG8rrRj4JkQRS.jpg",
@@ -25419,7 +25399,7 @@ window.RF983_CATALOGUE = [
     "id": 3154,
     "name": "Milma Prime Homogenized Toned Milk · 465 ml",
     "baseName": "Milma Prime Homogenized Toned Milk",
-    "ml": "മിൽമ പ്രൈം ഹോോമോജനൈസ്ഡ് ടോൺഡ് പാൽ",
+    "ml": "മിൽമ പ്രൈം ഹോമോജനൈസ്ഡ് ടോൺഡ് പാൽ",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/April2023/skX4m6hosNmxsWR4c0wP.png",
     "packSize": "465 ml",
