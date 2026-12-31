@@ -23,8 +23,8 @@ function needsVerifiedPhoto(product){
   if(!product.image)return true;
   let host="";
   try{host=new URL(product.image).hostname.toLowerCase()}catch{}
-  const trustedDairyHosts=new Set(["milma.com","shop.amul.com","bbassets.com","static.wixstatic.com"]);
-  if(product.category==="Dairy & Eggs"&&!trustedDairyHosts.has(host))return true;
+  const trustedDairyHosts=new Set(["milma.com","shop.amul.com","bbassets.com","static.wixstatic.com","tiimg.tistatic.com","goma.co.in","cdn.sanity.io"]);
+  if(product.category==="Dairy & Eggs")return !trustedDairyHosts.has(host);
   return genericPhotoKeys.has(host)||(photoFamilyCounts.get(product.image)?.size||0)>1&&host!=="milma.com";
 }
 const translations = {
