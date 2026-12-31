@@ -24947,19 +24947,19 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3107,
-    "name": "Milma Skimmed Milk Curd · 100 ml",
-    "baseName": "Milma Skimmed Milk Curd",
-    "ml": "മിൽമ സ്കിംഡ് തൈര്",
+    "name": "Milma Slim Curd",
+    "baseName": "Milma Slim Curd",
+    "ml": "മിൽമ സ്ലിം തൈര്",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/May2023/xySf428J5f9AM4TgnAq6.jpg",
-    "packSize": "100 ml",
+    "packSize": "Pack size to confirm",
     "brand": "Milma"
   },
   {
     "id": 3108,
-    "name": "Milma Toned Milk Curd",
-    "baseName": "Milma Toned Milk Curd",
-    "ml": "മിൽമ ടോൺഡ് തൈര്",
+    "name": "Milma Classic Curd",
+    "baseName": "Milma Classic Curd",
+    "ml": "മിൽമ ക്ലാസിക് തൈര്",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/April2023/qEiwh4qbyuA1jjahbxQ3.png",
     "packSize": "Pack size to confirm",
@@ -24967,9 +24967,9 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3109,
-    "name": "Milma Double Toned Milk Curd",
-    "baseName": "Milma Double Toned Milk Curd",
-    "ml": "മിൽമ ഡബിൾ ടോൺഡ് തൈര്",
+    "name": "Milma Elite Curd",
+    "baseName": "Milma Elite Curd",
+    "ml": "മിൽമ എലൈറ്റ് തൈര്",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/May2023/5eRXgX6uiHQOLxOrmn2T.png",
     "packSize": "Pack size to confirm",
@@ -25424,5 +25424,105 @@ window.RF983_CATALOGUE = [
     "image": "https://milma.com/storage/products/April2023/skX4m6hosNmxsWR4c0wP.png",
     "packSize": "465 ml",
     "brand": "Milma"
+  },
+  {
+    "id": 3155,
+    "name": "Amul Masti Dahi · 450 g",
+    "baseName": "Amul Masti Dahi",
+    "ml": "അമുൽ മസ്തി തൈര്",
+    "category": "Dairy & Eggs",
+    "image": "https://www.bbassets.com/media/uploads/p/s/40308499_1-amul-masti-curd.jpg",
+    "packSize": "450 g",
+    "brand": "Amul"
+  },
+  {
+    "id": 3156,
+    "name": "Amul Masti Dahi · 1 kg",
+    "baseName": "Amul Masti Dahi",
+    "ml": "അമുൽ മസ്തി തൈര്",
+    "category": "Dairy & Eggs",
+    "image": "https://www.bbassets.com/media/uploads/p/s/40147629_4-amul-masti-dahi.jpg",
+    "packSize": "1 kg",
+    "brand": "Amul"
+  },
+  {
+    "id": 3157,
+    "name": "Milky Mist Set Curd · 200 g",
+    "baseName": "Milky Mist Set Curd",
+    "ml": "മിൽക്കി മിസ്റ്റ് സെറ്റ് തൈര്",
+    "category": "Dairy & Eggs",
+    "image": "https://static.wixstatic.com/media/60b717_7784df65b3274aa4a5eac53b656cf500~mv2.jpg/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/60b717_7784df65b3274aa4a5eac53b656cf500~mv2.jpg",
+    "packSize": "200 g",
+    "brand": "Milky Mist"
+  },
+  {
+    "id": 3158,
+    "name": "Milky Mist Set Curd · 400 g",
+    "baseName": "Milky Mist Set Curd",
+    "ml": "മിൽക്കി മിസ്റ്റ് സെറ്റ് തൈര്",
+    "category": "Dairy & Eggs",
+    "image": "https://static.wixstatic.com/media/60b717_7784df65b3274aa4a5eac53b656cf500~mv2.jpg/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/60b717_7784df65b3274aa4a5eac53b656cf500~mv2.jpg",
+    "packSize": "400 g",
+    "brand": "Milky Mist"
+  },
+  {
+    "id": 3159,
+    "name": "Milky Mist Probiotic Curd · 200 g",
+    "baseName": "Milky Mist Probiotic Curd",
+    "ml": "മിൽക്കി മിസ്റ്റ് പ്രോബയോട്ടിക് തൈര്",
+    "category": "Dairy & Eggs",
+    "image": "https://static.wixstatic.com/media/60b717_bf67b055681b406fb0739a934b7ea0f1~mv2.jpg/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/60b717_bf67b055681b406fb0739a934b7ea0f1~mv2.jpg",
+    "packSize": "200 g",
+    "brand": "Milky Mist"
+  },
+  {
+    "id": 3160,
+    "name": "Milky Mist Probiotic Curd · 400 g",
+    "baseName": "Milky Mist Probiotic Curd",
+    "ml": "മിൽക്കി മിസ്റ്റ് പ്രോബയോട്ടിക് തൈര്",
+    "category": "Dairy & Eggs",
+    "image": "https://static.wixstatic.com/media/60b717_bf67b055681b406fb0739a934b7ea0f1~mv2.jpg/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/60b717_bf67b055681b406fb0739a934b7ea0f1~mv2.jpg",
+    "packSize": "400 g",
+    "brand": "Milky Mist"
+  },
+  {
+    "id": 3161,
+    "name": "Milky Mist Probiotic Curd · 1 kg",
+    "baseName": "Milky Mist Probiotic Curd",
+    "ml": "മിൽക്കി മിസ്റ്റ് പ്രോബയോട്ടിക് തൈര്",
+    "category": "Dairy & Eggs",
+    "image": "https://static.wixstatic.com/media/60b717_bf67b055681b406fb0739a934b7ea0f1~mv2.jpg/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/60b717_bf67b055681b406fb0739a934b7ea0f1~mv2.jpg",
+    "packSize": "1 kg",
+    "brand": "Milky Mist"
+  },
+  {
+    "id": 3162,
+    "name": "Milky Mist Pouch Curd · 135 g",
+    "baseName": "Milky Mist Pouch Curd",
+    "ml": "മിൽക്കി മിസ്റ്റ് പൗച്ച് തൈര്",
+    "category": "Dairy & Eggs",
+    "image": "https://static.wixstatic.com/media/60b717_0b7b46e753784d6c97d9bb1c553db863~mv2.jpg/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/60b717_0b7b46e753784d6c97d9bb1c553db863~mv2.jpg",
+    "packSize": "135 g",
+    "brand": "Milky Mist"
+  },
+  {
+    "id": 3163,
+    "name": "Milky Mist Pouch Curd · 400 g",
+    "baseName": "Milky Mist Pouch Curd",
+    "ml": "മിൽക്കി മിസ്റ്റ് പൗച്ച് തൈര്",
+    "category": "Dairy & Eggs",
+    "image": "https://static.wixstatic.com/media/60b717_0b7b46e753784d6c97d9bb1c553db863~mv2.jpg/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/60b717_0b7b46e753784d6c97d9bb1c553db863~mv2.jpg",
+    "packSize": "400 g",
+    "brand": "Milky Mist"
+  },
+  {
+    "id": 3164,
+    "name": "Milky Mist Pouch Curd · 1 kg",
+    "baseName": "Milky Mist Pouch Curd",
+    "ml": "മിൽക്കി മിസ്റ്റ് പൗച്ച് തൈര്",
+    "category": "Dairy & Eggs",
+    "image": "https://static.wixstatic.com/media/60b717_0b7b46e753784d6c97d9bb1c553db863~mv2.jpg/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/60b717_0b7b46e753784d6c97d9bb1c553db863~mv2.jpg",
+    "packSize": "1 kg",
+    "brand": "Milky Mist"
   }
 ];
