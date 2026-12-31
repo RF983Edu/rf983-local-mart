@@ -24552,22 +24552,22 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3110,
-    "name": "Milma Set Curd · 100 g",
-    "baseName": "Milma Set Curd",
-    "ml": "മിൽമ സെറ്റ് തൈര്",
-    "category": "Dairy & Eggs",
-    "image": "https://milma.com/storage/products/April2023/KUwavqu4l32Fe7yrHlkT.png",
-    "packSize": "100 g",
-    "brand": "Milma"
-  },
-  {
-    "id": 3111,
     "name": "Milma Set Curd · 200 g",
     "baseName": "Milma Set Curd",
     "ml": "മിൽമ സെറ്റ് തൈര്",
     "category": "Dairy & Eggs",
     "image": "https://milma.com/storage/products/April2023/KUwavqu4l32Fe7yrHlkT.png",
     "packSize": "200 g",
+    "brand": "Milma"
+  },
+  {
+    "id": 3111,
+    "name": "Milma Set Curd · 400 g",
+    "baseName": "Milma Set Curd",
+    "ml": "മിൽമ സെറ്റ് തൈര്",
+    "category": "Dairy & Eggs",
+    "image": "https://milma.com/storage/products/April2023/KUwavqu4l32Fe7yrHlkT.png",
+    "packSize": "400 g",
     "brand": "Milma"
   },
   {
@@ -24882,22 +24882,22 @@ window.RF983_CATALOGUE = [
   },
   {
     "id": 3143,
-    "name": "Milma Fresh Cream · 100 ml",
+    "name": "Milma Fresh Cream · 200 ml",
     "baseName": "Milma Fresh Cream",
     "ml": "മിൽമ ഫ്രഷ് ക്രീം",
     "category": "Dairy & Eggs",
     "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "100 ml",
+    "packSize": "200 ml",
     "brand": "Milma"
   },
   {
     "id": 3144,
-    "name": "Milma Paneer Pickle · 100 g",
+    "name": "Milma Paneer Pickle · 200 g",
     "baseName": "Milma Paneer Pickle",
     "ml": "മിൽമ പനീർ അച്ചാർ",
     "category": "Snacks & Packaged Foods",
     "image": "https://images.unsplash.com/photo-1621939514649-280e2aa2f9a0?auto=format&fit=crop&w=1000&q=85",
-    "packSize": "100 g",
+    "packSize": "200 g",
     "brand": "Milma"
   },
   {
