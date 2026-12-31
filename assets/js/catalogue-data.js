@@ -66,9 +66,14 @@ window.RF983_CATALOGUE = [
     "baseName": "White Onions",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://img-cdn.krishijagran.com/97342/morc15873_please_create_images_of_white_onions_ar_169_c02bb245-f53d-4a7d-9822-3585a76a3897_0.png",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/White%20onions.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA; verify file page",
+      "source": "https://commons.wikimedia.org/wiki/File:White_onions.jpg"
+    }
   },
   {
     "id": 28,
@@ -76,9 +81,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Shallots",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shallot%20(Sambar%20Onion)%20(2).JPG?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Ask27",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shallot_(Sambar_Onion)_(2).JPG"
+    }
   },
   {
     "id": 33,
@@ -266,9 +276,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Drumsticks",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Moringa%20oleifera%20drumstick%20pods.JPG?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "license on Commons file page",
+      "source": "https://commons.wikimedia.org/wiki/File:Moringa_oleifera_drumstick_pods.JPG"
+    }
   },
   {
     "id": 98,
@@ -336,9 +351,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Ash Gourd",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Raw%20winter%20melon.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "license on Commons file page",
+      "source": "https://commons.wikimedia.org/wiki/File:Raw_winter_melon.jpg"
+    }
   },
   {
     "id": 123,
@@ -421,9 +441,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Curry Leaves",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Curry%20leaves.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "See Commons file page",
+      "license": "CC BY-SA; verify file page",
+      "source": "https://commons.wikimedia.org/wiki/File:Curry_leaves.jpg"
+    }
   },
   {
     "id": 153,
@@ -551,9 +576,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Yam",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yam%20roots.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "license on Commons file page",
+      "source": "https://commons.wikimedia.org/wiki/File:Yam_roots.jpg"
+    }
   },
   {
     "id": 198,
@@ -561,9 +591,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Tapioca",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cassava%20Tapioca%20Alappuzha%202021.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "license on Commons file page",
+      "source": "https://commons.wikimedia.org/wiki/File:Cassava_Tapioca_Alappuzha_2021.jpg"
+    }
   },
   {
     "id": 203,
@@ -596,9 +631,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Cluster Beans",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Beans.JPG?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "license on Commons file page",
+      "source": "https://commons.wikimedia.org/wiki/File:Beans.JPG"
+    }
   },
   {
     "id": 223,
@@ -606,9 +646,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Broad Beans",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Beans.JPG?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "license on Commons file page",
+      "source": "https://commons.wikimedia.org/wiki/File:Beans.JPG"
+    }
   },
   {
     "id": 228,
@@ -641,9 +686,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Lettuce",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Raw%20lettuce.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Raw_lettuce.jpg"
+    }
   },
   {
     "id": 243,
@@ -661,9 +711,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Zucchini",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zucchini%20(20240716).jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "license on Commons file page",
+      "source": "https://commons.wikimedia.org/wiki/File:Zucchini_(20240716).jpg"
+    }
   },
   {
     "id": 253,
@@ -671,9 +726,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Chow Chow",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chow%20Chou%20veg.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Lakshmikanta Manna",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chow_Chou_veg.jpg"
+    }
   },
   {
     "id": 258,
@@ -721,9 +781,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Amaranthus Leaves",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amaranthus%20dubius%2C%20Red%20Spinach%2C%20%E0%B4%9A%E0%B5%80%E0%B4%B0.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "license on Commons file page",
+      "source": "https://commons.wikimedia.org/wiki/File:Amaranthus_dubius%2C_Red_Spinach%2C_%E0%B4%9A%E0%B5%80%E0%B4%B0.jpg"
+    }
   },
   {
     "id": 278,
@@ -776,9 +841,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Green Papaya",
     "ml": "",
     "category": "Vegetables",
-    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Carica%20papaya%20at%20Kavvaayi.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "license on Commons file page",
+      "source": "https://commons.wikimedia.org/wiki/File:Carica_papaya_at_Kavvaayi.jpg"
+    }
   },
   {
     "id": 303,
@@ -846,9 +916,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Yelakki Banana",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SingleYelakki%20banana%2C%20bangalore%2C%20karnataka%20single.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Mohanramus",
+      "license": "license on Commons file page",
+      "source": "https://commons.wikimedia.org/wiki/File:SingleYelakki_banana%2C_bangalore%2C_karnataka_single.jpg"
+    }
   },
   {
     "id": 328,
@@ -931,9 +1006,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Alphonso Mango",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonso%20mango.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "G patkar",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Alphonso_mango.jpg"
+    }
   },
   {
     "id": 358,
@@ -941,9 +1021,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Banganapalli Mango",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mango%20Banganapalli%20variety.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Thamizhpparithi Maari",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mango_Banganapalli_variety.jpg"
+    }
   },
   {
     "id": 363,
@@ -1306,9 +1391,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Sapota",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Manilkara%20Zapota%20in%20HK.JPG?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "HK Arun",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Manilkara_Zapota_in_HK.JPG"
+    }
   },
   {
     "id": 488,
@@ -1376,9 +1466,14 @@ window.RF983_CATALOGUE = [
     "baseName": "Sweet Tamarind",
     "ml": "",
     "category": "Fruits",
-    "image": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tamarind-curryleaves.jpg?width=1000",
     "packSize": "1 kg",
-    "brand": ""
+    "brand": "",
+    "imageCredit": {
+      "author": "Pralee",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tamarind-curryleaves.jpg"
+    }
   },
   {
     "id": 513,
