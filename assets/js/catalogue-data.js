@@ -1,4 +1,4 @@
-/* RF983 Local Mart central catalogue. Milma product names and stated pack sizes checked against official listings; official packshots are used where available. No shop prices or shop assignments are stored here. */
+/* RF983 Local Mart central catalogue. Official product packshots are used where verified; no shop prices or shop assignments are stored here. */
 window.RF983_CATALOGUE = [
   {
     "id": 3,
@@ -19596,7 +19596,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Amul Ghee",
     "ml": "",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://shop.amul.com/s/62fa94df8c13af2e242eba16/65ba25a7a55405fa02e1881f/webp/01-hero-image_amul-pure-ghee-tetrapack-1l.png",
     "packSize": "200 ml / g",
     "brand": "Amul"
   },
@@ -19606,7 +19606,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Amul Ghee",
     "ml": "",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://shop.amul.com/s/62fa94df8c13af2e242eba16/65ba25a7a55405fa02e1881f/webp/01-hero-image_amul-pure-ghee-tetrapack-1l.png",
     "packSize": "500 ml / g",
     "brand": "Amul"
   },
@@ -19616,7 +19616,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Amul Ghee",
     "ml": "",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://shop.amul.com/s/62fa94df8c13af2e242eba16/65ba25a7a55405fa02e1881f/webp/01-hero-image_amul-pure-ghee-tetrapack-1l.png",
     "packSize": "1 L / kg",
     "brand": "Amul"
   },
@@ -19626,7 +19626,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Amul Ghee",
     "ml": "",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://shop.amul.com/s/62fa94df8c13af2e242eba16/65ba25a7a55405fa02e1881f/webp/01-hero-image_amul-pure-ghee-tetrapack-1l.png",
     "packSize": "2 L / kg",
     "brand": "Amul"
   },
@@ -19636,7 +19636,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Amul Ghee",
     "ml": "",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://shop.amul.com/s/62fa94df8c13af2e242eba16/65ba25a7a55405fa02e1881f/webp/01-hero-image_amul-pure-ghee-tetrapack-1l.png",
     "packSize": "1 pack",
     "brand": "Amul"
   },
@@ -20246,7 +20246,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Nirapara Puttu Podi",
     "ml": "",
     "category": "Rice, Flour & Pulses",
-    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://nirapara.com/image/products/White%20Puttu%20Podi/1793273214image1rn1402.jpg",
     "packSize": "250 g",
     "brand": "Nirapara"
   },
@@ -20256,7 +20256,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Nirapara Puttu Podi",
     "ml": "",
     "category": "Rice, Flour & Pulses",
-    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://nirapara.com/image/products/White%20Puttu%20Podi/1793273214image1rn1402.jpg",
     "packSize": "500 g",
     "brand": "Nirapara"
   },
@@ -20266,7 +20266,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Nirapara Puttu Podi",
     "ml": "",
     "category": "Rice, Flour & Pulses",
-    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://nirapara.com/image/products/White%20Puttu%20Podi/1793273214image1rn1402.jpg",
     "packSize": "1 kg",
     "brand": "Nirapara"
   },
@@ -20276,7 +20276,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Nirapara Puttu Podi",
     "ml": "",
     "category": "Rice, Flour & Pulses",
-    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://nirapara.com/image/products/White%20Puttu%20Podi/1793273214image1rn1402.jpg",
     "packSize": "2 kg",
     "brand": "Nirapara"
   },
@@ -20286,7 +20286,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Nirapara Puttu Podi",
     "ml": "",
     "category": "Rice, Flour & Pulses",
-    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://nirapara.com/image/products/White%20Puttu%20Podi/1793273214image1rn1402.jpg",
     "packSize": "5 kg",
     "brand": "Nirapara"
   },
