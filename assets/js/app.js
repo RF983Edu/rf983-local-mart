@@ -21,7 +21,55 @@ function refreshCart(){saveCart();renderCart();renderProducts();}
 const $=s=>document.querySelector(s);
 const t=key=>translations[language][key]||translations.en[key]||key;
 function showToast(message){const el=$("#toast");el.textContent=message;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2400)}
-function renderProducts(){const query=$("#productSearch").value.trim().toLowerCase(),selectedCategory=$("#categoryFilter").value;const list=products.filter(p=>(activeCategory==="all"||p.category===activeCategory)&&(selectedCategory==="all"||p.category===selectedCategory)&&[p.baseName,p.name,p.ml,p.category,p.packSize,p.brand].join(" ").toLowerCase().includes(query));const shown=list.slice(0,visibleProductLimit);$("#productGrid").innerHTML=list.length?shown.map(p=>{const qty=cart.find(x=>x.id===p.id)?.qty||0;const title=language==="ml"&&p.ml?p.ml:(p.baseName||p.name);return `<article class="product-card"><div class="product-art"><img src="${p.image}" alt="${title}" loading="${p.id<=12?"eager":"lazy"}" decoding="async" referrerpolicy="no-referrer" onerror="if(!this.dataset.fallback){this.dataset.fallback='1';this.src='https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85';}else{this.hidden=true;this.parentElement.classList.add('image-unavailable');}"><span class="product-tag">RF983 CATALOGUE</span></div><div class="product-info"><div class="product-shop">CENTRAL PRODUCT</div><h3>${title}</h3><div class="product-meta">${p.category} · ${p.packSize}</div><div class="product-bottom"><small class="shop-price-note">Price set by each shop</small>${qty? `<div class="quantity-control" aria-label="Quantity controls"><button class="quantity-button" data-change="-1" data-qty="${p.id}" aria-label="Decrease quantity">−</button><strong>${qty} × ${p.packSize}</strong><button class="quantity-button" data-change="1" data-qty="${p.id}" aria-label="Increase quantity">+</button></div>`:`<button class="add-button" data-add="${p.id}">+ Add to list</button>`}</div></div></article>`}).join("")+(list.length>visibleProductLimit?`<div class="catalogue-load-more"><button class="add-button" data-load-more>Load more products · ${list.length-visibleProductLimit} remaining</button></div>`:""):`<div class="empty-state">${t("empty")}</div>`}
+function renderProducts(){const query=$("#productSearch").value.trim().toLowerCase(),selectedCategory=$("#categoryFilter").value;const list=products.filter(p=>(activeCategory==="all"||p.category===activeCategory)&&(selectedCategory==="all"||p.category===selectedCategory)&&[p.baseName,p.name,p.ml,p.category,p.packSize,p.brand].join(" ").toLowerCase().includes(query));const shown=list.slice(0,visibleProductLimit);$("#productGrid").innerHTML=list.length?shown.map(p=>{const qty=cart.find(x=>x.id===p.id)?.qty||0;const title=language==="ml"&&p.ml?p.ml:(p.baseName||p.name);return `<article class="product-card"><div class="product-art"><img src="${p.image}" alt="${title}" loading="${p.id<=12?"eager":"lazy"}" decoding="async" referrerpolicy="no-referrer" data-product-search="${(p.baseName||p.name).replace(/"/g,"&quot;")}" data-product-brand="${(p.brand||"").replace(/"/g,"&quot;")}" data-generic-photo="${p.image&&p.image.includes("images.unsplash.com")?"true":"false"}" onerror="this.hidden=true;this.parentElement.classList.add('image-unavailable');"><span class="product-tag">RF983 CATALOGUE</span></div><div class="product-info"><div class="product-shop">CENTRAL PRODUCT</div><h3>${title}</h3><div class="product-meta">${p.category} · ${p.packSize}</div><div class="product-bottom"><small class="shop-price-note">Price set by each shop</small>${qty? `<div class="quantity-control" aria-label="Quantity controls"><button class="quantity-button" data-change="-1" data-qty="${p.id}" aria-label="Decrease quantity">−</button><strong>${qty} × ${p.packSize}</strong><button class="quantity-button" data-change="1" data-qty="${p.id}" aria-label="Increase quantity">+</button></div>`:`<button class="add-button" data-add="${p.id}">+ Add to list</button>`}</div></div></article>`}).join("")+(list.length>visibleProductLimit?`<div class="catalogue-load-more"><button class="add-button" data-load-more>Load more products · ${list.length-visibleProductLimit} remaining</button></div>`:""):`<div class="empty-state">${t("empty")}</div>`}
+/* Product-photo recovery: replace broad stock category images with relevant, credited Commons photographs. */
+const commonsPhotoCache=new Map(),commonsPhotoQueue=[];
+let commonsPhotoActive=0;
+function cleanPhotoText(value){return String(value||"").replace(/<[^>]*>/g," ").replace(/&nbsp;/g," ").replace(/&#160;/g," ").replace(/\s+/g," ").trim();}
+function photoTerms(value){return String(value||"").toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(w=>w.length>2&&!["the","and","with","fresh","plain","whole","adult","classic","product","food","drink","liquid","powder","packaged","brand","style","plus"].includes(w));}
+function commonsCandidateScore(title,terms){const t=String(title||"").toLowerCase().replace(/[^a-z0-9 ]/g," ");let score=0;for(const term of terms){const stem=term.endsWith("s")?term.slice(0,-1):term;if(t.includes(term)||t.includes(stem))score+=term.length>4?3:1;}if(/logo|icon|diagram|illustration|chart|map|poster|screenshot|flag|coat of arms/i.test(title))return -99;return score;}
+async function findCommonsProductPhoto(name,brand){
+ const key=(brand+" "+name).trim();
+ if(commonsPhotoCache.has(key))return commonsPhotoCache.get(key);
+ const terms=photoTerms(name+" "+brand);
+ if(!terms.length||/\bknife\b/i.test(name))return null;
+ const q=encodeURIComponent("filetype:bitmap "+key);
+ const url="https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch="+q+"&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=1000&format=json&origin=*";
+ try{
+  const response=await fetch(url,{headers:{"Accept":"application/json"}});
+  if(!response.ok)throw new Error("Commons search unavailable");
+  const data=await response.json(),pages=Object.values(data.query?.pages||{});
+  const ranked=pages.map(page=>({page,score:commonsCandidateScore(page.title,terms)})).filter(x=>x.score>0&&x.page.imageinfo?.[0]?.thumburl).sort((a,b)=>b.score-a.score);
+  const best=ranked[0]?.page;
+  if(!best){commonsPhotoCache.set(key,null);return null;}
+  const info=best.imageinfo[0],meta=info.extmetadata||{};
+  const credit=cleanPhotoText(meta.Artist?.value||meta.Credit?.value||info.user||"Wikimedia Commons contributor");
+  const license=cleanPhotoText(meta.LicenseShortName?.value||"Wikimedia Commons");
+  const result={url:info.thumburl,page:info.descriptionurl||("https://commons.wikimedia.org/wiki/"+encodeURIComponent(best.title.replace(/ /g,"_"))),credit,license,title:best.title};
+  commonsPhotoCache.set(key,result);return result;
+ }catch(error){commonsPhotoCache.set(key,null);return null;}
+}
+function applyCommonsPhoto(img,result){
+ if(!img.isConnected)return;
+ if(!result){img.hidden=true;img.dataset.searchPending="false";img.parentElement.classList.add("image-unavailable");return;}
+ img.hidden=false;img.src=result.url;img.alt=img.alt||result.title;img.dataset.searchPending="false";img.classList.add("product-photo-commons");img.parentElement.classList.remove("image-unavailable");
+ const credit=document.createElement("a");credit.className="photo-credit";credit.href=result.page;credit.target="_blank";credit.rel="noopener noreferrer";credit.textContent="Photo: "+result.credit+" · "+result.license;credit.setAttribute("aria-label","Open photo source and licence on Wikimedia Commons");img.parentElement.appendChild(credit);
+}
+function queueCommonsPhoto(img){
+ if(!img||img.dataset.commonsQueued||img.dataset.genericPhoto!=="true"||/\bknife\b/i.test(img.dataset.productSearch||""))return;
+ img.dataset.commonsQueued="true";img.dataset.searchPending="true";commonsPhotoQueue.push(img);processCommonsPhotoQueue();
+}
+async function processCommonsPhotoQueue(){
+ while(commonsPhotoActive<3&&commonsPhotoQueue.length){
+  const img=commonsPhotoQueue.shift();if(!img?.isConnected)continue;
+  commonsPhotoActive++;
+  findCommonsProductPhoto(img.dataset.productSearch,img.dataset.productBrand).then(result=>applyCommonsPhoto(img,result)).finally(()=>{commonsPhotoActive--;processCommonsPhotoQueue();});
+ }
+}
+const commonsPhotoIntersection=typeof IntersectionObserver!=="undefined"?new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){queueCommonsPhoto(entry.target);commonsPhotoIntersection.unobserve(entry.target);}}),{rootMargin:"280px"}):null;
+const productPhotoMutation=typeof MutationObserver!=="undefined"?new MutationObserver(records=>records.forEach(record=>record.addedNodes.forEach(node=>{if(node.nodeType!==1)return;const images=[...(node.matches?.("img[data-generic-photo='true']")?[node]:[]),...node.querySelectorAll?.("img[data-generic-photo='true']")||[]];images.forEach(img=>{if(commonsPhotoIntersection)commonsPhotoIntersection.observe(img);else queueCommonsPhoto(img);});}))):null;
+if(productPhotoMutation)productPhotoMutation.observe($("#productGrid"),{childList:true,subtree:true});
+
 function renderCart(){const count=cart.reduce((n,x)=>n+x.qty,0);$("#cartCount").textContent=count;$("#cartTotal").textContent="Set by shops";$("#cartItems").innerHTML=cart.length?cart.map(x=>`<div class="cart-row"><div class="cart-row-main"><strong>${language==="ml"&&x.ml?x.ml:(x.baseName||x.name)}</strong><small>${x.category} · ${x.packSize} · Price set by shop</small><div class="cart-row-controls"><button class="cart-quantity-button" data-cart-qty="${x.id}" data-change="-1" aria-label="Decrease quantity">−</button><span aria-live="polite">${x.qty} × ${x.packSize}</span><button class="cart-quantity-button" data-cart-qty="${x.id}" data-change="1" aria-label="Increase quantity">+</button><button class="cart-remove" data-remove="${x.id}">${t("remove")}</button></div></div></div>`).join(""):`<p class="empty-state">${t("cartEmpty")}</p>`}
 function setLanguage(next){language=next;document.documentElement.lang=next;document.body.classList.toggle("ml",next==="ml");document.querySelectorAll("[data-i18n]").forEach(el=>{const value=t(el.dataset.i18n);if(value.includes("<"))el.innerHTML=value;else el.textContent=value});document.querySelectorAll("[data-i18n-placeholder]").forEach(el=>el.placeholder=t(el.dataset.i18nPlaceholder));$("#languageToggle").textContent=next==="en"?"മലയാളം":"English";renderProducts();renderCart()}
 function openModal(title,message,icon="i"){$("#modalTitle").textContent=title;$("#modalText").textContent=message;$("#modalIcon").textContent=icon;$("#infoModal").classList.add("open");$("#infoModal").setAttribute("aria-hidden","false")}
