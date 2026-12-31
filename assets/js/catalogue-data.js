@@ -1566,7 +1566,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Fresh Cow Milk",
     "ml": "പശുവിൻ പാൽ",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Milk_in_a_glass.JPG?width=1000",
+    "image": "https://tiimg.tistatic.com/fp/3/007/542/100-pure-fresh-cows-milk-with-goodness-of-calcium-potassium-iron-587.jpg",
     "packSize": "100 ml",
     "brand": "",
     "imageCredit": {
@@ -1581,7 +1581,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Fresh Cow Milk",
     "ml": "പശുവിൻ പാൽ",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Milk_in_a_glass.JPG?width=1000",
+    "image": "https://tiimg.tistatic.com/fp/3/007/542/100-pure-fresh-cows-milk-with-goodness-of-calcium-potassium-iron-587.jpg",
     "packSize": "200 ml",
     "brand": "",
     "imageCredit": {
@@ -1596,7 +1596,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Fresh Cow Milk",
     "ml": "പശുവിൻ പാൽ",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Milk_in_a_glass.JPG?width=1000",
+    "image": "https://tiimg.tistatic.com/fp/3/007/542/100-pure-fresh-cows-milk-with-goodness-of-calcium-potassium-iron-587.jpg",
     "packSize": "500 ml",
     "brand": "",
     "imageCredit": {
@@ -1611,7 +1611,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Fresh Cow Milk",
     "ml": "പശുവിൻ പാൽ",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Milk_in_a_glass.JPG?width=1000",
+    "image": "https://tiimg.tistatic.com/fp/3/007/542/100-pure-fresh-cows-milk-with-goodness-of-calcium-potassium-iron-587.jpg",
     "packSize": "1 L",
     "brand": "",
     "imageCredit": {
@@ -1626,7 +1626,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Fresh Cow Milk",
     "ml": "പശുവിൻ പാൽ",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Milk_in_a_glass.JPG?width=1000",
+    "image": "https://tiimg.tistatic.com/fp/3/007/542/100-pure-fresh-cows-milk-with-goodness-of-calcium-potassium-iron-587.jpg",
     "packSize": "2 L",
     "brand": "",
     "imageCredit": {
@@ -1641,7 +1641,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Fresh Buffalo Milk",
     "ml": "എരുമപ്പാൽ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://static.wixstatic.com/media/02ee09_7584a714f6dd40768b90a752ca6526f4~mv2.jpg/v1/fill/w_532%2Ch_592%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/02ee09_7584a714f6dd40768b90a752ca6526f4~mv2.jpg",
     "packSize": "100 ml",
     "brand": ""
   },
@@ -1651,7 +1651,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Fresh Buffalo Milk",
     "ml": "എരുമപ്പാൽ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://static.wixstatic.com/media/02ee09_7584a714f6dd40768b90a752ca6526f4~mv2.jpg/v1/fill/w_532%2Ch_592%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/02ee09_7584a714f6dd40768b90a752ca6526f4~mv2.jpg",
     "packSize": "200 ml",
     "brand": ""
   },
@@ -1661,7 +1661,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Fresh Buffalo Milk",
     "ml": "എരുമപ്പാൽ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://static.wixstatic.com/media/02ee09_7584a714f6dd40768b90a752ca6526f4~mv2.jpg/v1/fill/w_532%2Ch_592%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/02ee09_7584a714f6dd40768b90a752ca6526f4~mv2.jpg",
     "packSize": "500 ml",
     "brand": ""
   },
@@ -1671,7 +1671,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Fresh Buffalo Milk",
     "ml": "എരുമപ്പാൽ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://static.wixstatic.com/media/02ee09_7584a714f6dd40768b90a752ca6526f4~mv2.jpg/v1/fill/w_532%2Ch_592%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/02ee09_7584a714f6dd40768b90a752ca6526f4~mv2.jpg",
     "packSize": "1 L",
     "brand": ""
   },
@@ -1681,7 +1681,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Fresh Buffalo Milk",
     "ml": "എരുമപ്പാൽ",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://static.wixstatic.com/media/02ee09_7584a714f6dd40768b90a752ca6526f4~mv2.jpg/v1/fill/w_532%2Ch_592%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/02ee09_7584a714f6dd40768b90a752ca6526f4~mv2.jpg",
     "packSize": "2 L",
     "brand": ""
   },
@@ -1691,7 +1691,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Curd",
     "ml": "തൈര്",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
+    "image": "https://goma.co.in/uploads/equipments/ef16248b4a5441bfa2c377eea9c22c6b.jpg",
     "packSize": "100 g",
     "brand": "",
     "imageCredit": {
@@ -1706,7 +1706,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Curd",
     "ml": "തൈര്",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
+    "image": "https://goma.co.in/uploads/equipments/ef16248b4a5441bfa2c377eea9c22c6b.jpg",
     "packSize": "200 g",
     "brand": "",
     "imageCredit": {
@@ -1721,7 +1721,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Curd",
     "ml": "തൈര്",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
+    "image": "https://goma.co.in/uploads/equipments/ef16248b4a5441bfa2c377eea9c22c6b.jpg",
     "packSize": "500 g",
     "brand": "",
     "imageCredit": {
@@ -1736,7 +1736,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Curd",
     "ml": "തൈര്",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
+    "image": "https://goma.co.in/uploads/equipments/ef16248b4a5441bfa2c377eea9c22c6b.jpg",
     "packSize": "1 kg",
     "brand": "",
     "imageCredit": {
@@ -1751,7 +1751,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Curd",
     "ml": "തൈര്",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
+    "image": "https://goma.co.in/uploads/equipments/ef16248b4a5441bfa2c377eea9c22c6b.jpg",
     "packSize": "2 kg",
     "brand": "",
     "imageCredit": {
@@ -1766,7 +1766,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Greek Yogurt",
     "ml": "ഗ്രീക്ക് യോഗർട്ട്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://cdn.sanity.io/images/6q8jcgp3/production/ebce0724b1bbf7803689251b3cae09c209ee0dcb-1024x1024.jpg",
     "packSize": "100 g",
     "brand": ""
   },
@@ -1776,7 +1776,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Greek Yogurt",
     "ml": "ഗ്രീക്ക് യോഗർട്ട്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://cdn.sanity.io/images/6q8jcgp3/production/ebce0724b1bbf7803689251b3cae09c209ee0dcb-1024x1024.jpg",
     "packSize": "200 g",
     "brand": ""
   },
@@ -1786,7 +1786,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Greek Yogurt",
     "ml": "ഗ്രീക്ക് യോഗർട്ട്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://cdn.sanity.io/images/6q8jcgp3/production/ebce0724b1bbf7803689251b3cae09c209ee0dcb-1024x1024.jpg",
     "packSize": "500 g",
     "brand": ""
   },
@@ -1796,7 +1796,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Greek Yogurt",
     "ml": "ഗ്രീക്ക് യോഗർട്ട്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://cdn.sanity.io/images/6q8jcgp3/production/ebce0724b1bbf7803689251b3cae09c209ee0dcb-1024x1024.jpg",
     "packSize": "1 kg",
     "brand": ""
   },
@@ -1806,7 +1806,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Greek Yogurt",
     "ml": "ഗ്രീക്ക് യോഗർട്ട്",
     "category": "Dairy & Eggs",
-    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=85",
+    "image": "https://cdn.sanity.io/images/6q8jcgp3/production/ebce0724b1bbf7803689251b3cae09c209ee0dcb-1024x1024.jpg",
     "packSize": "2 kg",
     "brand": ""
   },
@@ -1816,7 +1816,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Plain Yogurt",
     "ml": "പ്ലെയിൻ യോഗർട്ട്",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
+    "image": "https://goma.co.in/uploads/equipments/ef16248b4a5441bfa2c377eea9c22c6b.jpg",
     "packSize": "100 g",
     "brand": "",
     "imageCredit": {
@@ -1831,7 +1831,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Plain Yogurt",
     "ml": "പ്ലെയിൻ യോഗർട്ട്",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
+    "image": "https://goma.co.in/uploads/equipments/ef16248b4a5441bfa2c377eea9c22c6b.jpg",
     "packSize": "200 g",
     "brand": "",
     "imageCredit": {
@@ -1846,7 +1846,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Plain Yogurt",
     "ml": "പ്ലെയിൻ യോഗർട്ട്",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
+    "image": "https://goma.co.in/uploads/equipments/ef16248b4a5441bfa2c377eea9c22c6b.jpg",
     "packSize": "500 g",
     "brand": "",
     "imageCredit": {
@@ -1861,7 +1861,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Plain Yogurt",
     "ml": "പ്ലെയിൻ യോഗർട്ട്",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
+    "image": "https://goma.co.in/uploads/equipments/ef16248b4a5441bfa2c377eea9c22c6b.jpg",
     "packSize": "1 kg",
     "brand": "",
     "imageCredit": {
@@ -1876,7 +1876,7 @@ window.RF983_CATALOGUE = [
     "baseName": "Plain Yogurt",
     "ml": "പ്ലെയിൻ യോഗർട്ട്",
     "category": "Dairy & Eggs",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfect_Curd_yoghurt_picture.JPG?width=1000",
+    "image": "https://goma.co.in/uploads/equipments/ef16248b4a5441bfa2c377eea9c22c6b.jpg",
     "packSize": "2 kg",
     "brand": "",
     "imageCredit": {
