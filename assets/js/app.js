@@ -2,7 +2,7 @@ const products = window.RF983_CATALOGUE;
 // Treat shared generic stock/category photographs as unverified. Keep genuine
 // brand-hosted pack shots intact, and let the exact-name Commons resolver replace
 // only generic or reused non-brand images.
-const genericPhotoKeys=new Set(["images.unsplash.com","commons.wikimedia.org"]);
+const genericPhotoKeys=new Set(["images.unsplash.com"]);
 const photoFamilyCounts=new Map();
 for(const product of products){
   if(!product.image)continue;
