@@ -166,3 +166,5 @@ body{color:var(--ink);background:#fff;font-family:"DM Sans","Manjari",sans-serif
 .cart-shop-heading span{font-size:10px;font-weight:700;color:#627267;white-space:nowrap}
 .cart-shop-group .cart-row{padding:12px 2px;border-bottom:1px solid #f0f3f0}
 .cart-shop-group .cart-row:last-child{border-bottom:0}
+
+.catalogue-load-more{grid-column:1/-1;display:flex;justify-content:center;padding:18px}.shop-price-note{font-size:10px;color:var(--muted);font-weight:700}.product-art img{width:100%;height:100%;object-fit:cover}.product-art .product-tag{z-index:1}
